@@ -1,0 +1,27 @@
+# Copia de Dexed para consultar y comparar
+referencia/
+# Cartuchos de terceros, para probar. Los tres de fábrica sí van: sin ellos no compila
+bancos/
+*.syx
+!plugin/fabrica/*.syx
+# La maqueta del diseño lleva cartuchos de terceros adentro
+docs/diseno/
+# JUCE 7.0.10, sin cambios: se baja aparte, ver README.md
+terceros/JUCE/
+# De Surge, sólo lo que usa GB-1 y sus licencias. Ver terceros/LEEME.md
+terceros/sst-*/*
+!terceros/sst-*/include/
+!terceros/sst-*/LICENSE.md
+!terceros/sst-*/README.md
+# Compilación y audio de prueba
+build/
+salida/
+*.wav
+*.flp
+# Notas internas
+.superpowers/
+docs/superpowers/
+docs/pendientes.md
+docs/marketing.md
+docs/guion-audio.md
+docs/jueces-*.md

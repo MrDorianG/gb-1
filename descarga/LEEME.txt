@@ -1,0 +1,89 @@
+﻿GB-1, de Garyware
+=================
+
+Un sinte con dos motores FM de seis operadores, lado A y lado B.
+VST3 y programa independiente, para Windows de 64 bits. Gratis.
+
+In English: README.txt
+
+
+Qué hay en esta carpeta
+-----------------------
+GB-1.vst3     el plugin, para tu DAW (es una carpeta: copiala entera)
+GB-1.exe      el mismo sinte suelto, sin DAW
+LICENSE.txt   la licencia (GNU GPL v3)
+NOTICES.txt   de dónde sale cada parte y su licencia (en inglés)
+
+
+Instalar el plugin
+------------------
+1. Descomprimí el ZIP y cerrá tu DAW.
+2. Copiá la carpeta GB-1.vst3 entera a:
+      C:\Program Files\Common Files\VST3
+   Windows va a pedir permiso de administrador.
+3. Abrí tu DAW y volvé a buscar plugins. En FL Studio:
+   Options > Manage plugins > Find plugins.
+4. Aparece como «GB-1», de «Garyware», entre los instrumentos.
+
+Para actualizar, hacé lo mismo y reemplazá la carpeta anterior.
+
+
+Si Windows avisa
+----------------
+GB-1 no está firmado. Al abrir GB-1.exe, Windows puede decir que
+«protegió su PC». Si lo bajaste del enlace que compartió Garyware,
+tocá «Más información» y después «Ejecutar de todas formas».
+
+
+Primeros pasos
+--------------
+1. Tocá la pantalla crema de arriba: ya vienen 64 performances.
+2. Mové los cuatro macros, abajo a la izquierda. El nombre dice qué
+   hace cada uno.
+3. «Presets», debajo de A o de B, cambia la voz de ese lado. Vienen
+   tres cartuchos, y podés abrir tus archivos .syx de DX7.
+4. «Save» guarda tu versión. Las performances de fábrica no se
+   pisan: ponele otro nombre a la tuya.
+
+GB-1.exe: la placa de sonido y el teclado MIDI se eligen en
+Options > Audio/MIDI Settings.
+
+
+Dónde quedan tus sonidos
+------------------------
+Pegá esto en la barra de direcciones de una carpeta de Windows:
+   %APPDATA%\Garyware
+
+   GB-1 Performances    tus performances
+   GB-1 Voices          tus voces
+   GB-1 Shapes          tus formas de LFO
+
+Los cartuchos nuevos van a la carpeta del último cartucho que
+abriste, o a «GB-1 Cartridges» en Documentos.
+
+
+Desinstalar
+-----------
+Borrá GB-1.vst3 de C:\Program Files\Common Files\VST3, y GB-1.exe.
+Tus sonidos quedan en las carpetas de arriba.
+
+
+Para tener en cuenta
+--------------------
+- Probado en Windows 11 con FL Studio 20 y REAPER 7. Puede andar en
+  otros DAW, pero no se probó.
+- Todavía sin probar: el aftertouch, y el programa independiente con
+  un teclado MIDI de verdad. Si los usás, contale a Gary cómo te fue.
+- ¿Encontraste una falla? Mandá tu DAW, tu versión de Windows y los
+  pasos para repetirla.
+
+
+Licencia y código
+-----------------
+GB-1 es software libre, bajo la GNU GPL v3 (ver LICENSE.txt), sin
+ninguna garantía. Código fuente de esta versión:
+   @CODIGO@
+
+GB-1 es un proyecto independiente, sin relación con Yamaha
+Corporation y sin su respaldo. DX7 se nombra sólo para describir el
+formato de los cartuchos y el tipo de síntesis.

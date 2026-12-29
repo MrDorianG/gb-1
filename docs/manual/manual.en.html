@@ -1,0 +1,469 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>GB-1, English manual</title><meta name="author" content="Garyware"><link rel="stylesheet" href="estilo.css"></head><body>
+
+<section class="hoja tapa">
+<div class="marca">Garyware</div><h1>GB-1</h1>
+<p class="entra">English manual. A synth with two FM engines, side A and side B, for electric pianos, pads and basses that move.</p>
+<figure><img src="fotos/main.jpg" alt="The GB-1 panel, on the Main tab"></figure>
+<ol><li>Install and first sound<span>{pag instalar}</span></li><li>The main screen<span>{pag main}</span></li><li>Performances<span>{pag performances}</span></li><li>Voices and cartridges<span>{pag cartuchos}</span></li><li>Modulation<span>{pag modulacion}</span></li><li>The eleven effects<span>{pag efectos}</span></li><li>Editing a voice<span>{pag editar}</span></li><li>Common problems<span>{pag problemas}</span></li></ol>
+<p class="ver">Version 0.9.0, a test release. VST3 and standalone program for 64-bit Windows. Free and open source.</p>
+</section>
+
+<section class="hoja">
+<h1><i>1</i>Install and first sound</h1>
+<h2>The plugin</h2>
+<ol><li>Unzip the download and close your DAW.</li>
+<li>Copy the whole <b>GB-1.vst3</b> folder to <code>C:\Program Files\Common Files\VST3</code>. Windows will ask for administrator permission.</li>
+<li>Open your DAW and scan for plugins again. In FL Studio: <b>Options &gt; Manage plugins &gt; Find plugins</b>.</li>
+<li>It shows up as <b>GB-1</b>, by Garyware, among the instruments.</li></ol>
+<p>To update, do the same and replace the old folder.</p>
+<h2>Without a DAW</h2>
+<p><b>GB-1.exe</b> is the same synth on its own, with nothing to install. Choose your audio device and MIDI keyboard in <b>Options &gt; Audio/MIDI Settings</b>. When you open it, it comes back the way you left it.</p>
+<div class="dato"><p>GB-1 is not signed. When you open GB-1.exe, Windows may say it “protected your PC”. If you downloaded it from the Garyware page, click <b>More info</b> and then <b>Run anyway</b>.</p></div>
+<h2>Your first sound</h2>
+<ol><li>Play a few notes. In a DAW, a new GB-1 starts with <b>EP Flanger</b>, an electric piano.</li>
+<li>Move the four macros, at the bottom left: <b>Bright</b>, <b>Length</b>, <b>Flanger</b> and <b>Space</b>. They do something different in each sound, and the name tells you what.</li>
+<li>Click the cream display at the top. It opens the 64 performances that come with GB-1.</li>
+<li>Click one to hear it. <b>Double-click</b> to choose it and go back to the panel.</li>
+<li>Changed it and like it? <b>Save</b> keeps it under any name you want.</li></ol>
+<h2>Where your sounds are kept</h2>
+<p>Paste <code>%APPDATA%\Garyware</code> into the address bar of any Windows folder. To make a backup, just copy that folder and the one with your cartridges.</p>
+<table><tr><th>What</th><th>Where</th></tr>
+<tr><td>Your performances</td><td><b>GB-1 Performances</b></td></tr><tr><td>Your voices</td><td><b>GB-1 Voices</b></td></tr><tr><td>Your LFO shapes</td><td><b>GB-1 Shapes</b></td></tr>
+<tr><td>New cartridges</td><td>The folder of the last cartridge you opened, or <b>GB-1 Cartridges</b> in Documents</td></tr></table>
+{hoja instalar}
+
+<section class="hoja">
+<h1><i>2</i>The main screen</h1>
+<p class="entra">GB-1 is two synths in one: side A, green, and side B, coral.</p>
+{foto main 86% 1:665,49 2:893,14 3:1358,49 4:354,80 5:490,143 6:700,201 7:213,591 8:588,589 9:784,624 10:147,800}
+<ul class="leyenda">
+<li><span>1</span><b>Performance.</b> The complete sound. Click it to open the list; the arrows go to the previous or next one.</li>
+<li><span>2</span><b>Save, undo and redo.</b> You can undo almost anything, even opening another sound.</li>
+<li><span>3</span><b>Tabs.</b> Main to play, Edit for the voice, Matrix for modulation, and Effects.</li>
+<li><span>4</span><b>Out.</b> The final volume, with its meters. It is saved in the project, not in the performance.</li>
+<li><span>5</span><b>Sides A and B.</b> Each one has its own voice and mix.</li>
+<li><span>6</span><b>Dual, Split and panning.</b> How A and B share the work.</li>
+<li><span>7</span><b>Macros.</b> Four knobs that move several things at once. Click a name to change it.</li>
+<li><span>8</span><b>Modulation sources.</b> Drag one onto the knob you want to move.</li>
+<li><span>9</span><b>Shape and settings</b> of the chosen source.</li>
+<li><span>10</span><b>Wheels and keyboard.</b> Bend sets how many semitones the Pitch wheel reaches, from 1 to 24.</li></ul>
+<h2>Each side</h2>
+<table><tr><th>Control</th><th>What it does</th></tr>
+<tr><td><b>The letter A or B</b></td><td>Turns that side on or off.</td></tr>
+<tr><td><b>The display</b></td><td>Click it to open the voice in Edit. Right-click and choose <b>Init side</b> to start that side over.</td></tr>
+<tr><td><b>Presets</b></td><td>Changes only the voice of that side. The arrows go to the previous or next one in the cartridge.</td></tr>
+<tr><td><b>Mono</b></td><td>One note at a time. Tied notes don't attack again.</td></tr>
+<tr><td><b>Glide</b></td><td>The sound slides from one note to the next. Higher is slower.</td></tr>
+<tr><td><b>Pan · Volume</b></td><td>Place in the stereo image, and volume.</td></tr>
+<tr><td><b>Detune · Transpose</b></td><td>Tuning, in cents and in semitones. A little Detune on one side thickens the sound.</td></tr></table>
+{hoja main}
+
+<section class="hoja">
+<h2 style="margin-top:0">Dual and Split</h2>
+{foto split 1:604,153 2:797,153 3:618,205 4:603,481 5:640,517 6:735,762}
+<ul class="leyenda">
+<li><span>1</span><b>Dual.</b> Every note plays on A and on B: good for layers. Each side reaches 16 notes at once.</li>
+<li><span>2</span><b>Split.</b> A plays the low notes and B the high ones.</li>
+<li><span>3</span><b>Panning display.</b> Drag the A and B balls sideways. The mouse wheel changes the volume of the one under the pointer.</li>
+<li><span>4</span><b>A | B and Center.</b> The first sends one side to each end; the second puts both in the middle.</li>
+<li><span>5</span><b>Split point.</b> The arrows move the split note, which already belongs to B.</li>
+<li><span>6</span><b>Split marker.</b> You can drag it too. The colored line shows which keys each side plays.</li></ul>
+<h2>How the controls move</h2>
+<table><tr><th>Gesture</th><th>What it does</th></tr>
+<tr><td><b>Drag</b> up or down</td><td>Changes the value.</td></tr>
+<tr><td><b>Ctrl</b> while dragging</td><td>Ten times slower, for fine adjustments.</td></tr>
+<tr><td><b>Mouse wheel</b></td><td>Changes the value little by little.</td></tr>
+<tr><td><b>Double-click</b></td><td>Goes back to the initial value.</td></tr>
+<tr><td><b>Right-click</b></td><td><b>Enter value</b>, to type the value with its units: <code>375 ms</code>, <code>1.2k</code>, <code>L 30</code>. If your DAW allows it, its automation options appear there too.</td></tr></table>
+<p>Drag the bottom right corner to make the window larger or smaller. If you rest the mouse on a button, many of them show a short hint.</p>
+{hoja split}
+
+<section class="hoja">
+<h1><i>3</i>Performances</h1>
+<table><tr><th>Name</th><th>What it keeps</th></tr>
+<tr><td><b>Performance</b></td><td>Everything: both voices, the mix, the modulation, the macros and the effects.</td></tr>
+<tr><td><b>Voice</b></td><td>The FM sound of a single side, without mix or effects.</td></tr>
+<tr><td><b>Cartridge</b></td><td>A .syx file with 32 voices, the format of the Yamaha DX7.</td></tr></table>
+{foto performances 1:130,201 2:122,337 3:1225,157 4:745,137 5:920,137 6:405,218 7:640,686 8:1328,137}
+<ul class="leyenda">
+<li><span>1</span><b>Show.</b> <b>All</b> shows every one; <b>Favorites</b>, the ones with a star; <b>Mine</b>, yours; <b>Factory</b>, the 64 that come with GB-1.</li>
+<li><span>2</span><b>Tag.</b> Leaves only that type. It works together with Show. Click it again to remove it.</li>
+<li><span>3</span><b>Search.</b> Searches by name or author.</li>
+<li><span>4</span><b>A-Z or Newest.</b> By name, or newest first.</li>
+<li><span>5</span><b>+ New.</b> Starts from scratch: a simple wave on A, with B off, no effects and no modulation. You can undo it.</li>
+<li><span>6</span><b>Star.</b> Click it to add the sound to your favorites.</li>
+<li><span>7</span><b>A performance.</b> Click to open it and keep the list in view, so you can play while you browse. Double-click to open it and leave. Right-click for more options.</li>
+<li><span>8</span><b>Done.</b> Goes back to the panel, same as <b>Back</b>.</li></ul>
+<div class="dato"><p>The arrows next to the name, at the top, only go through what you left in the filter. If you chose <b>Bass</b>, they go from bass to bass. The top display shows which filter is on.</p></div>
+{hoja performances}
+
+<section class="hoja">
+<h2 style="margin-top:0">Saving your sound</h2>
+<p>Click <b>Save</b>, at the top, next to the name.</p>
+{foto guardar 88% 1:686,275 2:1129,275 3:1129,403 4:271,538}
+<ul class="leyenda">
+<li><span>1</span><b>Name.</b> The name of your performance.</li>
+<li><span>2</span><b>Author.</b> Next time, the last one you typed appears.</li>
+<li><span>3</span><b>Tag.</b> The type of sound, to find it later. Only one.</li>
+<li><span>4</span><b>Save.</b> If you already have one with that name, it says <b>Replace</b> and replaces it.</li></ul>
+<h2>Right-click in the list</h2>
+<table><tr><th>Option</th><th>What it does</th></tr>
+<tr><td><b>Rename</b></td><td>Changes the name, author or tag of one of yours.</td></tr>
+<tr><td><b>Duplicate</b></td><td>Makes a copy that is yours. Use it to start from a factory one, since those can't be overwritten.</td></tr>
+<tr><td><b>Add to favorites</b></td><td>Same as the star.</td></tr>
+<tr><td><b>Show file</b></td><td>Opens the folder where the file is.</td></tr>
+<tr><td><b>Delete…</b></td><td>Asks first, then sends yours to the recycle bin.</td></tr></table>
+<h2>Sharing a sound</h2>
+<p>Send the <code>.gb1</code> file that <b>Show file</b> points to: it carries everything, voices included. If someone sends you one, copy it to <b>GB-1 Performances</b>, inside <code>%APPDATA%\Garyware</code>.</p>
+<h2>Starting from scratch</h2>
+<p>There are three ways, and you can undo all of them:</p>
+<ul><li><b>+ New</b>, in the list.</li><li><b>Init performance</b>, with a right-click on the name at the top. It does the same.</li><li><b>Init side A</b> or <b>Init side B</b>, with a right-click on the colored display of that side. The other side doesn't change.</li></ul>
+<div class="dato"><p>Your DAW keeps the whole sound inside the project, even if you never use <b>Save</b>. Save is for using it in other projects.</p></div>
+{hoja guardar}
+
+<section class="hoja">
+<h1><i>4</i>Voices and cartridges</h1>
+<p>Click <b>Presets</b> on A or on B. GB-1 comes with three cartridges: <b>GB-1 Factory</b>, <b>GB-1 Digital 90</b> and <b>GB-1 Oddities</b>.</p>
+{foto biblioteca 94% 1:490,157 2:314,243 3:590,229 4:1225,157 5:332,556 6:332,623 7:332,701 8:1328,137}
+<ul class="leyenda">
+<li><span>1</span><b>A and B.</b> Which side the voice is for, without leaving the list.</li>
+<li><span>2</span><b>DX7 cartridges.</b> Click one to see its voices.</li>
+<li><span>3</span><b>The 32 voices.</b> Click to load one; double-click to load it and leave.</li>
+<li><span>4</span><b>Search.</b> Searches every cartridge and your own voices.</li>
+<li><span>5</span><b>Open .syx.</b> Opens a DX7 cartridge from your computer. The others in that folder appear too.</li>
+<li><span>6</span><b>+ New cartridge.</b> Creates one of your own, with 32 initial voices.</li>
+<li><span>7</span><b>My voices.</b> Your loose voices, without a cartridge.</li>
+<li><span>8</span><b>Done.</b> Goes back to the panel.</li></ul>
+<h2>Saving a voice</h2>
+<ol><li>In <b>Edit</b>, click <b>Save voice</b> and type a name of up to 10 letters.</li>
+<li>Choose a cartridge and a slot, or <b>Save to My voices</b>. If the slot is taken, GB-1 asks before replacing it.</li></ol>
+<p>Right-click a cartridge created in GB-1 to use <b>Rename</b> and <b>Delete</b>.</p>
+<div class="dato"><p><b>Backups.</b> The three factory cartridges are never modified. You can save into a downloaded one: the first time, the original stays next to it, ending in <code>.syx.original</code>, and every time you save, the previous version stays as <code>.syx.bak</code>.</p>
+<p><b>What a .syx can't hold.</b> GB-1's mix, effects, macros and modulation: that is what performances are for. An operator that is off is saved with Level at 0.</p></div>
+{hoja cartuchos}
+
+<section class="hoja">
+<h1><i>5</i>Modulation</h1>
+<p class="entra">Modulating means making something move by itself, or making many things move together. In GB-1 you do it by dragging.</p>
+{foto arrastrar 84% 1:499,579 2:80,392 3:344,374 4:352,505}
+<ol><li>Grab a source by its dots. Here, LFO 2.</li>
+<li>Drop it on a knob: the ones that accept it light up. If the knob is in Edit or Effects, hold the source over that tab for a moment, without letting go, and it opens.</li>
+<li>An <b>amber dot</b> appears. Drag it up or down to change how much it moves. Double-click removes it.</li>
+<li>The <b>arc</b> shows the range, and the small white dot, where it is now.</li></ol>
+<p>Hold <b>Shift</b> when you drop the source and it goes in as <b>Bipolar</b>: it moves to both sides of where the knob is, instead of only one.</p>
+<h2>The sources</h2>
+{foto fuentes 1:143,31 2:163,77 3:403,12 4:403,59 5:403,106 6:589,16 7:735,16 8:589,86 9:735,86}
+<ul class="leyenda">
+<li><span>1</span><b>Macros.</b> You move them, or your DAW does. Click a name to change it.</li>
+<li><span>2</span><b>The dots.</b> Drag from here. When amber, it is already moving something.</li>
+<li><span>3</span><b>LFO 1 to 4.</b> They repeat: vibrato, tremolo, rhythms.</li>
+<li><span>4</span><b>ENV 1 and 2.</b> They start with each note: attacks, sweeps.</li>
+<li><span>5</span><b>RND 1 and 2.</b> Random, without stopping.</li>
+<li><span>6</span><b>Random.</b> One random value for each note.</li>
+<li><span>7</span><b>Velocity.</b> How hard you play.</li>
+<li><span>8</span><b>Keyboard.</b> How high the note is.</li>
+<li><span>9</span><b>Aftertouch.</b> Pressing harder on a key you already hold, if your keyboard has it.</li></ul>
+<p>There is one more, <b>Mod wheel</b>, the modulation wheel: choose it from the list in Matrix.</p>
+{hoja modulacion}
+
+<section class="hoja">
+<h2 style="margin-top:0">The LFOs</h2>
+<p>Click <b>LFO 1</b> to <b>4</b> to see its settings, on the right.</p>
+{foto lfo 1:978,24 2:1048,14 3:1198,14 4:1294,14 5:1016,66 6:1078,66 7:1140,66 8:1202,66 9:1264,66 10:1326,66}
+<table class="ancha"><tr><th style="width:30mm">Control</th><th>What it does</th></tr>
+<tr><td><b>1 · Drawing</b></td><td>The shape, with a dot that shows where it is. Click it to open it in full size.</td></tr>
+<tr><td><b>2 · Shape</b></td><td>The arrows go through the basic ones, GB-1's twelve and yours.</td></tr>
+<tr><td><b>3 · Mode</b></td><td><b>Free:</b> never stops. <b>Trigger:</b> restarts with each note. <b>One shot:</b> runs once per note, like an envelope you drew yourself.</td></tr>
+<tr><td><b>4 · Sync</b></td><td>Follows the tempo of your project. Rate becomes a division, from 1/32 to 4 bars. <b>T</b> means triplet and the dot, dotted. <b>Freeze</b> holds it still where it is.</td></tr>
+<tr><td><b>5 · Rate</b></td><td>The speed: from one cycle every 20 seconds to 100 per second.</td></tr>
+<tr><td><b>6 · Phase</b></td><td>The point of the shape where it starts.</td></tr>
+<tr><td><b>7 · Delay</b></td><td>How long it waits after you play the note, up to 4 seconds.</td></tr>
+<tr><td><b>8 · Fade in</b></td><td>How long it takes to reach full strength, up to 4 seconds. With Delay, it gives a vibrato that comes in gradually.</td></tr>
+<tr><td><b>9 · Smooth</b></td><td>Softens the corners. Useful if a shape with jumps makes clicks.</td></tr>
+<tr><td><b>10 · Amount</b></td><td>How much it acts on everything it moves. A macro on Amount makes the whole vibrato grow.</td></tr></table>
+<h2>What each mode is for</h2>
+<table class="ancha"><tr><th style="width:30mm">I want…</th><th>Try</th></tr>
+<tr><td>A slow sway</td><td><b>Free</b>, with a low Rate, on Pan or on the Filter's Cutoff. All the notes move together.</td></tr>
+<tr><td>Every note to open the same way</td><td><b>Trigger</b>: the movement always starts from the same point.</td></tr>
+<tr><td>One hit per note</td><td><b>One shot</b>, with a falling shape, on the Level of a Modulator.</td></tr>
+<tr><td>A steady rhythm</td><td><b>Sync</b>, with a division, and a stepped shape on Volume.</td></tr></table>
+<p>If an LFO doesn't seem to do anything, check three things: that <b>Amount</b> isn't at 0, that the amber dot has an arc, and that Rate isn't on <b>Freeze</b>.</p>
+{hoja lfo}
+
+<section class="hoja">
+<h2 style="margin-top:0">Drawing your own shape</h2>
+<p>Click the LFO's drawing to open it in full size. While you play, the white dot shows where it is.</p>
+{foto forma 1:571,243 2:332,398 3:1090,241 4:1328,309 5:1090,470 6:1328,201 7:903,137 8:1113,137}
+<ul class="leyenda">
+<li><span>1</span><b>Points.</b> Drag them. Double-click adds or removes one.</li>
+<li><span>2</span><b>Small dots.</b> They bend the line.</li>
+<li><span>3</span><b>Draw.</b> Move points, or paint with steps, ramps or triangles.</li>
+<li><span>4</span><b>Grid.</b> How many parts it is divided into when painting.</li>
+<li><span>5</span><b>Shapes.</b> The ready-made ones and yours.</li>
+<li><span>6</span><b>Round.</b> Rounds everything.</li>
+<li><span>7</span><b>Copy LFO and Paste LFO.</b> They take the shape and its settings to another LFO.</li>
+<li><span>8</span><b>Save shape.</b> Keeps it for any project.</li></ul>
+<h2>A rhythm, step by step</h2>
+<ol><li>Drag <b>LFO 2</b> onto <b>Volume</b> of A. Take that knob to 0 and raise the amber dot: now the LFO controls the volume.</li>
+<li>Turn on <b>Sync</b> and set Rate to <b>1 bar</b>: the shape lasts one bar.</li>
+<li>Open the drawing. In <b>Grid</b> choose <b>16</b>, and in <b>Draw</b> the second button, the step.</li>
+<li>Paint by dragging over the grid. The height is how loud each step is; all the way down is silence.</li>
+<li>If the cuts click, raise <b>Smooth</b> a little.</li>
+<li>Like it? <b>Save shape</b>, and it stays in the Shapes list.</li></ol>
+<h2>The five Draw buttons</h2>
+<table><tr><td><b>Points</b></td><td>Move, add and bend, by hand.</td></tr>
+<tr><td><b>Step</b></td><td>Paints flat steps. For sequences and cuts.</td></tr>
+<tr><td><b>Ramp up</b></td><td>Each step starts low and grows.</td></tr>
+<tr><td><b>Ramp down</b></td><td>Each step hits and falls. Sounds like a pulse or pumping.</td></tr>
+<tr><td><b>Triangle</b></td><td>Each step rises and falls.</td></tr></table>
+<p>Each brush stroke is undone in one go. What you don't paint stays as it was.</p>
+{hoja formas}
+
+<section class="hoja">
+<h2 style="margin-top:0">The envelopes</h2>
+<p>An envelope is a path that starts with each note and ends when you let go. Click <b>ENV 1</b> or <b>2</b> to see its knobs.</p>
+<div class="par"><div>{foto env}</div><table>
+<tr><td><b>Delay</b></td><td>The wait before it starts.</td></tr>
+<tr><td><b>Attack</b></td><td>How long it takes to reach the top.</td></tr>
+<tr><td><b>Decay</b></td><td>How long it takes to fall to Sustain.</td></tr>
+<tr><td><b>Sustain</b></td><td>The height it holds while you press.</td></tr>
+<tr><td><b>Release</b></td><td>How long it takes to reach zero.</td></tr></table></div>
+<p>Delay, Attack, Decay and Release go up to 5 seconds. Click the drawing to open it in full size:</p>
+{foto envolvente 92% 1:110,452 2:240,207 3:198,383 4:400,335 5:501,290 6:715,487}
+<ul class="leyenda">
+<li><span>1</span><b>Delay.</b> Drag it sideways.</li>
+<li><span>2</span><b>Attack.</b> Further right is slower.</li>
+<li><span>3</span><b>Small dots.</b> They bend each stage. Double-click one to make it straight.</li>
+<li><span>4</span><b>Decay and Sustain.</b> Sideways, the time; up or down, the height.</li>
+<li><span>5</span><b>Dashed line.</b> The moment you let go of the key.</li>
+<li><span>6</span><b>Release.</b> Where it reaches zero.</li></ul>
+<h2>RND, the random sources</h2>
+<div class="par"><div>{foto rnd}</div><table>
+<tr><td><b>Type</b></td><td>The arrows change it: see below.</td></tr>
+<tr><td><b>Rate and Sync</b></td><td>How often it changes, or a division of the tempo.</td></tr>
+<tr><td><b>Delay</b></td><td>The wait after you play the note.</td></tr>
+<tr><td><b>Fade in</b></td><td>The time to reach full strength.</td></tr>
+<tr><td><b>Smooth</b></td><td>Only in Steps: softens the jumps.</td></tr></table></div>
+<table><tr><th>Type</th><th>How it moves</th></tr>
+<tr><td><b>Smooth</b></td><td>Goes from one random value to another without jumps. For pads that never repeat exactly.</td></tr>
+<tr><td><b>Steps</b></td><td>Jumps from one value to another. With Sync, it makes random sequences.</td></tr>
+<tr><td><b>Waves</b></td><td>Rises and falls like a wave, each time to a different height.</td></tr>
+<tr><td><b>Chaos</b></td><td>An irregular sway, hard to predict.</td></tr></table>
+{hoja env}
+
+<section class="hoja">
+<h2 style="margin-top:0">The Matrix tab</h2>
+<p>It shows all the modulations together, one per row. There is room for 64. The ones you drag appear here by themselves.</p>
+{foto matrix 1:180,207 2:368,207 3:472,207 4:630,207 5:1145,207 6:1250,207 7:1093,137 8:1214,137}
+<ul class="leyenda">
+<li><span>1</span><b>Source.</b> What moves it. Click to open the list of sources.</li>
+<li><span>2</span><b>Amount.</b> How much it moves. If negative, it moves the other way.</li>
+<li><span>3</span><b>Bipolar.</b> To both sides, or only one.</li>
+<li><span>4</span><b>Destination.</b> Which knob moves.</li>
+<li><span>5</span><b>Mute.</b> Silences it without removing it.</li>
+<li><span>6</span><b>Remove.</b> Deletes it.</li>
+<li><span>7</span><b>Mute all.</b> Silences all of them, to compare with the still sound. Click again to turn them all on.</li>
+<li><span>8</span><b>Clear all.</b> Deletes all of them. You can undo it.</li></ul>
+<p>At the end of the list, <b>+ New modulation</b> adds a row. You can also move the modulators themselves: for example, the Rate of an LFO with a macro.</p>
+<h2>Three recipes to try</h2>
+<table class="ancha"><tr><th style="width:33mm">Result</th><th>How</th></tr>
+<tr><td><b>A brightness macro</b></td><td>In Edit, find an operator that says <b>Modulator</b>. Drag Macro 1 onto its Level knob. If that macro already moves something, use another one. Then rename it: <b>Bright</b>.</td></tr>
+<tr><td><b>A pad that breathes</b></td><td>LFO 1 on Sine, with a very low Rate, to Pan of A. LFO 2, a little faster, to Pan of B. Hold <b>Shift</b> when you drop both, so they go to both sides.</td></tr>
+<tr><td><b>A bass that opens</b></td><td>Put a <b>Filter</b> first in Effects and lower Cutoff. Drag ENV 1 onto Cutoff, raise the amber dot and shorten Decay.</td></tr></table>
+<div class="dato"><p><b>Shared or per note.</b> In the Edit voice, each note has its own envelope. The mix and the effects are shared, so they follow the last note played. The exception is the Filter: if it is the first effect turned on for that side, and something that belongs to each note moves it, every note gets its own filter. The Filter's display then says <b>Per note</b>.</p></div>
+{hoja matrix}
+
+<section class="hoja">
+<h1><i>6</i>The eleven effects</h1>
+<p class="entra">There are six slots. Each one can hold any of the eleven effects, and you can repeat them.</p>
+{foto efectos 1:868,138 2:1200,138 3:150,195 4:641,266 5:894,195 6:971,300 7:948,379 8:535,440 9:1326,706 10:1029,441}
+<ul class="leyenda">
+<li><span>1</span><b>Slider.</b> Four slots fit in view. Drag it to see the other two.</li>
+<li><span>2</span><b>All effects.</b> Turns all of them off together, to compare. Each one remembers its On.</li>
+<li><span>3</span><b>Move.</b> Drag an effect by its dots, or by its name, to another slot. Its knobs and modulations go with it.</li>
+<li><span>4</span><b>Name.</b> Click it to open the list of effects. The arrows go to the next one.</li>
+<li><span>5</span><b>On.</b> Turns only that one on or off.</li>
+<li><span>6</span><b>Display.</b> Draws what the knobs do.</li>
+<li><span>7</span><b>Tempo sync.</b> Follows the tempo of your project: Rate or Time becomes a division.</li>
+<li><span>8</span><b>Knobs.</b> You can modulate all of them. The next pages explain what each one does.</li>
+<li><span>9</span><b>A, A + B or B.</b> Which side goes through it. This lets you put Reverb only on the piano and leave the bass dry.</li>
+<li><span>10</span><b>Order.</b> The sound goes from left to right.</li></ul>
+<h2>Three knobs you will see again</h2>
+<table><tr><td><b>Mix</b></td><td>How much effect is blended with the original sound. At 0 % you don't hear the effect.</td></tr>
+<tr><td><b>Low Cut</b></td><td>Removes the lows only from what the effect adds. The original sound stays whole.</td></tr>
+<tr><td><b>Tone</b></td><td>The brightness of what the effect adds. Lower is darker.</td></tr></table>
+<h2>The order changes the sound</h2>
+<p>A starting point that works: Drive, Filter or EQ first; then Chorus, Phaser or Flanger; Delay and Reverb last. Drive after Reverb is fine too: it dirties the whole tail.</p>
+<div class="dato"><p>If you automate an effect from the DAW, the automation belongs to the slot, not to the effect. If you move the effect later, the automation doesn't follow it.</p></div>
+{hoja efectos}
+
+<section class="hoja">
+<div class="fx"><div>{foto chorus}</div><div><h2>Chorus</h2><p>Adds slightly detuned copies. Widens pianos and pads.</p><table><tr><td><b>Rate</b></td><td>Speed of the sway, from 0.05 to 10 Hz. Slow sounds wide; fast, trembling.</td></tr><tr><td><b>Mix</b></td><td>How loud the copies are.</td></tr><tr><td><b>Depth</b></td><td>How far they detune.</td></tr><tr><td><b>Width</b></td><td>How far apart left and right are.</td></tr><tr><td><b>Tone</b></td><td>The brightness of the copies.</td></tr><tr><td><b>Low Cut</b></td><td>Removes the lows from the copies, so the bass stays firm.</td></tr></table></div></div>
+<div class="fx"><div>{foto phaser}</div><div><h2>Phaser</h2><p>A soft sweep that comes and goes, like a swirl.</p><table><tr><td><b>Rate</b></td><td>Speed of the sweep.</td></tr><tr><td><b>Mix</b></td><td>How marked the effect is.</td></tr><tr><td><b>Depth</b></td><td>How far it goes from the center, to both sides.</td></tr><tr><td><b>Feedback</b></td><td>Makes it stronger and more resonant. Negative values change its color.</td></tr><tr><td><b>Center</b></td><td>The middle frequency of the sweep, from 100 Hz to 8 kHz.</td></tr><tr><td><b>Stereo</b></td><td>Moves one side ahead of the other: the sweep opens up.</td></tr></table></div></div>
+<div class="fx"><div>{foto flanger}</div><div><h2>Flanger</h2><p>A more metallic sweep, like a plane going by.</p><table><tr><td><b>Rate</b></td><td>Speed of the sweep.</td></tr><tr><td><b>Mix</b></td><td>How marked the effect is.</td></tr><tr><td><b>Depth</b></td><td>How long the path is.</td></tr><tr><td><b>Feedback</b></td><td>Higher is more metallic. Negative values change its color.</td></tr><tr><td><b>Center</b></td><td>The middle frequency, from 60 Hz to 4 kHz. Lower sounds more hollow.</td></tr><tr><td><b>Stereo</b></td><td>Moves one side ahead of the other.</td></tr></table></div></div>
+{hoja fx1}
+
+<section class="hoja">
+<div class="fx"><div>{foto tremolo}</div><div><h2>Tremolo</h2><p>Raises and lowers the volume, by itself and evenly.</p><table><tr><td><b>Rate</b></td><td>Speed.</td></tr><tr><td><b>Depth</b></td><td>How far the volume drops in each cycle.</td></tr><tr><td><b>Shape</b></td><td><b>Sine</b> is soft; <b>Tri</b>, <b>Saw</b>, <b>Sqr</b> and <b>Pulse</b> are more and more chopped. In between, they blend.</td></tr><tr><td><b>Stereo</b></td><td>At 0 % both sides move together. At 100 % the sound goes from one side to the other.</td></tr><tr><td><b>Mix</b></td><td>Shrinks the whole effect.</td></tr></table></div></div>
+<div class="fx"><div>{foto drive}</div><div><h2>Drive</h2><p>Saturates, from a little warmth to noise. The middle arrows choose between twelve types.</p><table><tr><td><b>Drive</b></td><td>How hard it pushes. As you raise it, the volume is partly compensated.</td></tr><tr><td><b>Mix</b></td><td>Lower it to add dirt without losing the clean sound.</td></tr><tr><td><b>Tone</b></td><td>The brightness of the saturated sound, from 300 Hz to 18 kHz.</td></tr><tr><td><b>Level</b></td><td>The volume of the saturated sound, from -24 to +16 dB.</td></tr></table><p style="margin-top:1.8mm"><b>Soft</b>, <b>OJD</b> and <b>Asymmetric</b> round the wave. <b>Hard</b> and <b>Fuzz</b> clip harder. <b>Full Wave</b> and <b>Half Wave</b> flip or remove half of it. <b>Single Fold</b>, <b>Double Fold</b>, <b>West Coast</b> and <b>Sine</b> fold it. <b>Digital</b> turns it into steps.</p></div></div>
+<div class="fx"><div>{foto eq}</div><div><h2>EQ</h2><p>Raises or lowers lows, mids and highs.</p><table><tr><td><b>Low</b></td><td>The lows, 15 dB each way.</td></tr><tr><td><b>High</b></td><td>The highs, 15 dB each way.</td></tr><tr><td><b>Mid</b></td><td>The mids, 15 dB each way.</td></tr><tr><td><b>Mid Freq</b></td><td>Which mids it touches, from 200 Hz to 6 kHz.</td></tr><tr><td><b>Mid Q</b></td><td>How narrow that band is. High touches a single zone; low, a wide one.</td></tr><tr><td><b>Level</b></td><td>The final volume, 12 dB each way.</td></tr></table></div></div>
+{hoja fx2}
+
+<section class="hoja">
+<div class="fx"><div>{foto filter}</div><div><h2>Filter</h2><p>Lets part of the sound through. The middle arrows choose between thirteen types.</p><table><tr><td><b>Cutoff</b></td><td>Where it cuts, from 20 Hz to 20 kHz. This is the knob to modulate.</td></tr><tr><td><b>Resonance</b></td><td>Emphasizes the area around the cut. Very high, some types whistle.</td></tr><tr><td><b>Mix</b></td><td>How much of the filtered sound you hear.</td></tr><tr><td><b>Level</b></td><td>The volume, from -24 to +6 dB.</td></tr></table><p style="margin-top:1.8mm"><b>LP</b> removes highs: there are six, each with its own character. <b>HP</b> removes lows, <b>BP</b> leaves a band and <b>Notch</b> removes it; 24 dB cuts more than 12. <b>Comb +</b> and <b>Comb −</b> sound like a tube or a string. If the display says <b>Per note</b>, each note has its own filter.</p></div></div>
+<div class="fx"><div>{foto delay}</div><div><h2>Delay</h2><p>Repeats what you play.</p><table><tr><td><b>Time</b></td><td>The time between repeats, from 10 ms to 2 s. If you move it while it sounds, the pitch changes, like tape.</td></tr><tr><td><b>Mix</b></td><td>The volume of the repeats.</td></tr><tr><td><b>Feedback</b></td><td>How many repeats there are.</td></tr><tr><td><b>Ping Pong</b></td><td>At 100 % they bounce from side to side.</td></tr><tr><td><b>Tone</b></td><td>Each repeat comes out a little darker.</td></tr><tr><td><b>Low Cut</b></td><td>Each repeat comes out with fewer lows.</td></tr></table></div></div>
+<div class="fx"><div>{foto reverb}</div><div><h2>Reverb</h2><p>The sound of a space, from a room to a cathedral.</p><table><tr><td><b>Decay</b></td><td>How long the tail lasts, from 0.3 to 12 seconds.</td></tr><tr><td><b>Mix</b></td><td>How much space you hear.</td></tr><tr><td><b>Size</b></td><td>The size of the place.</td></tr><tr><td><b>Pre-delay</b></td><td>How long it takes to start, up to 100 ms. Separates the attack from the tail.</td></tr><tr><td><b>Damp</b></td><td>The brightness of the tail. Lower is darker.</td></tr><tr><td><b>Low Cut</b></td><td>Removes lows from the tail, so it doesn't get muddy.</td></tr></table></div></div>
+{hoja fx3}
+
+<section class="hoja">
+<div class="fx"><div>{foto crush}</div><div><h2>Crush</h2><p>Lowers the quality of the sound, like an old sampler.</p><table><tr><td><b>Bits</b></td><td>The precision, from 16 to 4. Fewer bits, more noise and roughness.</td></tr><tr><td><b>Mix</b></td><td>How much of the crushed sound you hear.</td></tr><tr><td><b>Rate</b></td><td>How many samples it takes, from 48 kHz to 30 Hz. Lower adds false, metallic highs.</td></tr><tr><td><b>Level</b></td><td>The volume of the crushed sound, 12 dB each way.</td></tr></table></div></div>
+<h2>Compressor</h2>
+<p>Evens out the volume: it lowers what is loud and raises what is quiet. In <b>3 Bands</b> it works separately on highs, mids and lows, and sounds dense and present.</p>
+<div class="dos" style="grid-template-columns:62mm 1fr">{foto compressor-0 1:141,132 2:92,134 3:14,160 4:219,105 5:48,300 6:18,366}
+<ul class="leyenda" style="columns:1">
+<li><span>1</span><b>Full dot.</b> Lowers what is loud. Sideways, from which volume; up or down, how much.</li>
+<li><span>2</span><b>Hollow dot.</b> The same, but it raises what is quiet.</li>
+<li><span>3</span><b>Bar.</b> What comes out. The small tick is what goes in, and the number, how much it changed.</li>
+<li><span>4</span><b>Volume of each band.</b> High, Mid and Low, 24 dB each way.</li>
+<li><span>5</span><b>Mode.</b> 3 Bands, 2 Bands, 1 Band or Limiter.</li>
+<li><span>6</span><b>Attack</b> is how long it takes to act, from 0.1 to 100 ms: slower lets the hit through. <b>Release</b>, how long it takes to let go, from 1 to 1000 ms. <b>Mix</b> adds the original sound.</li></ul></div>
+<p>Hold <b>Ctrl</b> to adjust the dots finely, and double-click to put them back. With a right-click, <b>Enter threshold</b> and <b>Enter ratio</b> accept a number.</p>
+{hoja fx4}
+
+<section class="hoja">
+<h2 style="margin-top:0">The other three Compressor modes</h2>
+<div class="tres"><div>{foto compressor-1}<p><b>2 Bands.</b> Lows and highs. <b>Split</b> chooses where they divide, from 80 Hz to 5 kHz. Useful to hold the bass without touching the rest.</p></div>
+<div>{foto compressor-2}<p><b>1 Band.</b> Everything together, the most natural. The line shows how much comes out for each volume that goes in. <b>Level</b> is the final volume.</p></div>
+<div>{foto compressor-3}<p><b>Limiter.</b> A ceiling. <b>Gain</b> raises the volume and <b>Ceiling</b> is the maximum, which is never exceeded. You can drag the dashed line too.</p></div></div>
+<h2>Using it for the first time</h2>
+<ol><li>Put it last and choose <b>1 Band</b>.</li>
+<li>Play, and drag the full dot to the left until the number at the top drops about 5 dB on the loud notes.</li>
+<li>Raise <b>Level</b> until it sounds as loud as before. Compare with <b>On</b>.</li>
+<li>If it lost its punch, raise <b>Attack</b>.</li></ol>
+<div class="dato"><p><b>3 Bands</b> starts by raising the quiet parts a lot. If it sounds like too much, lower <b>Mix</b> before touching the dots.</p></div>
+<h2>Which one to use</h2>
+<table><tr><th>I want…</th><th>Try</th></tr>
+<tr><td>A wider piano</td><td>Chorus with a low Rate and a high Width.</td></tr>
+<tr><td>Slow movement in a pad</td><td>Phaser, with a low Rate, and Reverb with a long Decay.</td></tr>
+<tr><td>A bass you can hear on small speakers</td><td>Drive, with Mix halfway.</td></tr>
+<tr><td>Lows that don't cloud the mix</td><td>Low Cut in Chorus, Delay and Reverb.</td></tr>
+<tr><td>Rhythm on a long note</td><td>Tremolo with Tempo sync and Shape on Sqr.</td></tr>
+<tr><td>Nothing going over the volume</td><td>Compressor, last and on Limiter.</td></tr></table>
+{hoja fx5}
+
+<section class="hoja">
+<h1><i>7</i>Editing a voice</h1>
+<p class="entra">FM synthesis makes complex sounds out of simple waves: one changes the shape of another, very fast. Four ideas are enough to start.</p>
+<div class="dos" style="grid-template-columns:62mm 1fr;align-items:center"><svg viewBox="0 0 300 230" role="img" aria-label="A modulator, on top, changes a carrier, below, which is the one you hear">
+<rect x="20" y="12" width="110" height="58" rx="8" fill="#e4dccd" stroke="#2a231d" stroke-width="2.5"/><text x="75" y="49" text-anchor="middle" font-size="22" fill="#2a231d">Modulator</text>
+<path d="M75 70V116M67 106l8 11 8-11" fill="none" stroke="#2a231d" stroke-width="2.5"/>
+<rect x="20" y="120" width="110" height="58" rx="8" fill="#4dbfb1" stroke="#2a231d" stroke-width="2.5"/><text x="75" y="157" text-anchor="middle" font-size="22" fill="#12312d">Carrier</text>
+<path d="M75 178V214M67 204l8 11 8-11" fill="none" stroke="#2a231d" stroke-width="2.5"/>
+<text x="146" y="47" font-size="19" fill="#6b5f55">Not heard: brightness</text><text x="146" y="155" font-size="19" fill="#6b5f55">Heard: volume</text><text x="96" y="214" font-size="19" fill="#6b5f55">Output</text></svg>
+<ol><li>There are six <b>operators</b>. Each one is a simple wave with its own envelope.</li><li>The <b>algorithm</b> says how they connect.</li><li>In a <b>Carrier</b>, Level is volume. In a <b>Modulator</b>, Level is brightness.</li><li>The <b>frequency</b> of a modulator sets the color: whole ratios sound like strings or piano; the others, like bells or metal.</li></ol></div>
+<h2>Three ways to learn by listening</h2>
+<ol><li>Open a performance you like and go to <b>Edit</b>. Turn the operators off one at a time, with <b>On</b>, and listen to what is missing.</li><li>Choose a <b>Modulator</b> and move its <b>Level</b>, little by little. It is the change you hear most.</li><li>Start with <b>Init side A</b>: a single operator plays, with nothing on top. Raise the <b>Level</b> of operator 2 and move its <b>Coarse</b>. That shows you what a modulator does.</li></ol>
+<p>If you get lost, undo with the arrow at the top. When you like it, <b>Save voice</b> keeps the voice and <b>Save</b>, the complete sound.</p>
+<h2>Four changes to start with</h2>
+<table class="ancha"><tr><th style="width:48mm">I want it to sound…</th><th>Try this</th></tr>
+<tr><td>Brighter or darker</td><td>Level of a <b>Modulator</b>, little by little.</td></tr>
+<tr><td>Shorter or longer</td><td>In the envelope of each <b>Carrier</b>: <b>R2</b> and <b>R3</b> while you hold the key; <b>R4</b> when you let go. Higher is faster.</td></tr>
+<tr><td>Rougher</td><td><b>Feedback</b>, next to the algorithm.</td></tr>
+<tr><td>More metallic</td><td><b>Fine</b> of a <b>Modulator</b>.</td></tr></table>
+{hoja editar}
+
+<section class="hoja">
+<h2 style="margin-top:0">The Edit tab</h2>
+<p>The six operators are at the top. The middle row shows the chosen operator, and the bottom one, what belongs to the whole voice.</p>
+{foto edit 1:52,143 2:700,143 3:1225,143 4:264,222 5:220,301 6:686,301 7:972,301 8:1328,301 9:165,524 10:492,524 11:1012,524}
+<ul class="leyenda">
+<li><span>1</span><b>Edit A and Edit B.</b> The side you are editing.</li>
+<li><span>2</span><b>The voice.</b> Click the letter to turn that side on or off. Click anywhere else to open the voices.</li>
+<li><span>3</span><b>Copy to B and Save voice.</b> Copies the whole voice to the other side, without changing its mix, or saves it.</li>
+<li><span>4</span><b>The six operators.</b> Click one to see it below.</li>
+<li><span>5</span><b>Operator envelope.</b> How that operator evolves.</li>
+<li><span>6</span><b>Frequency.</b> Its tuning.</li>
+<li><span>7</span><b>Keyboard scaling.</b> How it changes with the note.</li>
+<li><span>8</span><b>Output.</b> How much comes out.</li>
+<li><span>9</span><b>Algorithm.</b> How the six connect.</li>
+<li><span>10</span><b>Pitch envelope.</b> The tuning over time.</li>
+<li><span>11</span><b>LFO and transpose.</b> The voice's own LFO.</li></ul>
+<h2>The operator cards</h2>
+<div class="par" style="grid-template-columns:58mm 1fr"><div>{foto edit-carta}</div><table>
+<tr><td><b>Carrier</b></td><td>You hear it. It has the color of the side.</td></tr>
+<tr><td><b>Modulator</b></td><td>You don't hear it: it brightens another one. It is drawn in a light color.</td></tr>
+<tr><td><b>On</b></td><td>Turns it off, to hear what it adds.</td></tr>
+<tr><td><b>The knob</b></td><td>Its Level, the same one as in Output.</td></tr>
+<tr><td><b>Amber dot</b></td><td>Next to the name, something in that operator is modulated. On the knob, its Level is modulated.</td></tr></table></div>
+<p>Right-click a card for <b>Copy operator</b>, <b>Paste operator</b> and <b>Paste envelope only</b>. It also works from A to B.</p>
+{hoja edit1}
+
+<section class="hoja">
+<h2 style="margin-top:0">Operator envelope</h2>
+{foto edit-env 80%}
+<p>It has four levels, <b>L1</b> to <b>L4</b>, and the speed to reach each one, <b>R1</b> to <b>R4</b>. For the R sliders, higher is faster. You can drag the points in the drawing too.</p>
+<table><tr><td><b>R1 · L1</b></td><td>The attack. R1 at 99 hits instantly; lower, it comes in gradually.</td></tr>
+<tr><td><b>R2 · L2</b></td><td>The first change, right after the attack.</td></tr>
+<tr><td><b>R3 · L3</b></td><td>Where it stays while you hold the key. L3 at 0 makes the note die away by itself, like a piano.</td></tr>
+<tr><td><b>R4 · L4</b></td><td>When you let go. L4 is also where the note starts from: it is almost always 0.</td></tr></table>
+<h2>Frequency and Output</h2>
+<div class="par" style="grid-template-columns:52mm 1fr"><div>{foto edit-frec}</div><table>
+<tr><td><b>Ratio</b></td><td>The operator follows the keys. <b>x 1.00</b> is the note you play; <b>x 2.00</b>, one octave up.</td></tr>
+<tr><td><b>Fixed</b></td><td>The same frequency on every key. For percussion and noises.</td></tr>
+<tr><td><b>Coarse</b></td><td>In Ratio, the whole number, up to 31; at 0 it means 0.5. In Fixed, it chooses between 1, 10, 100 and 1000 Hz.</td></tr>
+<tr><td><b>Fine</b></td><td>The values between two whole numbers. In a Modulator, it sounds like bells or metal.</td></tr>
+<tr><td><b>Detune</b></td><td>Detunes very slightly. Thickens the sound.</td></tr></table></div>
+<div class="par" style="grid-template-columns:40mm 1fr"><div>{foto edit-salida}</div><table>
+<tr><td><b>Level</b></td><td>How much comes out. In a Carrier it is volume; in a Modulator, brightness.</td></tr>
+<tr><td><b>Velocity</b></td><td>How much it depends on how hard you play, from 0 to 7. In a Modulator, playing hard gives more brightness.</td></tr>
+<tr><td><b>LFO Amp</b></td><td>How much the voice's LFO moves it, from 0 to 3. It needs Amp Mod.</td></tr></table></div>
+{hoja edit2}
+
+<section class="hoja">
+<h2 style="margin-top:0">Keyboard scaling</h2>
+<div class="par" style="grid-template-columns:70mm 1fr"><div>{foto edit-escala}</div><table>
+<tr><td><b>Break</b></td><td>The note where the change begins.</td></tr>
+<tr><td><b>Left · Right</b></td><td>How much Level changes to the left and to the right of that note.</td></tr>
+<tr><td><b>The two buttons</b></td><td>The curve on each side. <b>−</b> goes down and <b>+</b> goes up; <b>Lin</b> is even and <b>Exp</b>, more and more.</td></tr>
+<tr><td><b>Rate Scale</b></td><td>Shortens the envelope on high notes, from 0 to 7.</td></tr></table></div>
+<p>High notes too harsh? In a Modulator, leave the right button on <b>− Lin</b> and raise <b>Right</b>.</p>
+<h2>Algorithm</h2>
+<div class="par" style="grid-template-columns:62mm 1fr"><div>{foto edit-alg}</div><table>
+<tr><td><b>Arrows</b></td><td>Go through the 32 algorithms.</td></tr>
+<tr><td><b>Drawing</b></td><td>You hear the colored ones; the others modulate the one below them. Click one to choose that operator.</td></tr>
+<tr><td><b>Feedback</b></td><td>The operator with the line that loops back modulates itself, from 0 to 7. Higher is rougher.</td></tr>
+<tr><td><b>Sync</b></td><td>Every note starts at the same point of the wave: the attack is always the same.</td></tr></table></div>
+<h2>Pitch envelope</h2>
+<div class="par" style="grid-template-columns:78mm 1fr"><div>{foto edit-tono}</div><div><p>Moves the tuning of the whole voice. It works like the operators' one: four speeds and four levels.</p><p><b>50</b> is the normal note; higher goes up and lower goes down. With all four levels at 50 it does nothing. For a hit at the start, raise <b>L4</b> and leave <b>R1</b> high.</p></div></div>
+<h2>LFO and transpose</h2>
+<div class="par" style="grid-template-columns:78mm 1fr"><div>{foto edit-lfo}</div><table>
+<tr><td><b>Wave</b></td><td>Each click goes to the next one: Triangle, Saw down, Saw up, Square, Sine and S &amp; hold, which is random.</td></tr>
+<tr><td><b>Key sync</b></td><td>The LFO restarts with every note.</td></tr>
+<tr><td><b>Speed · Delay</b></td><td>The speed, and how long it takes to appear.</td></tr>
+<tr><td><b>Pitch Mod</b></td><td>Moves the tuning. For vibrato, raise <b>Pitch Sens</b> too.</td></tr>
+<tr><td><b>Amp Mod</b></td><td>How much it moves the level, in the operators that have <b>LFO Amp</b>.</td></tr>
+<tr><td><b>Transpose</b></td><td>24 semitones each way, saved in the voice.</td></tr></table></div>
+<div class="dato"><p><b>Two different LFOs.</b> The one in Edit is part of the voice and travels in the cartridge. The ones in the bottom strip belong to GB-1: they move any knob and are saved in the performance.</p></div>
+{hoja edit3}
+
+<section class="hoja">
+<h1><i>8</i>Common problems</h1>
+<table class="ancha"><tr><th style="width:52mm">What happens</th><th>What to do</th></tr>
+<tr><td>The DAW can't find GB-1</td><td>Check that the whole <b>GB-1.vst3</b> folder is in <code>C:\Program Files\Common Files\VST3</code> and scan for plugins again. You need 64-bit Windows and a 64-bit DAW.</td></tr>
+<tr><td>Windows won't open GB-1.exe</td><td><b>More info</b> and then <b>Run anyway</b>.</td></tr>
+<tr><td>GB-1.exe makes no sound</td><td>In <b>Options &gt; Audio/MIDI Settings</b>, choose your audio device and tick your MIDI keyboard.</td></tr>
+<tr><td>One side makes no sound</td><td>Check that the letter A or B is lit and that Volume isn't at 0. In Split, each side only plays in its part of the keyboard.</td></tr>
+<tr><td>It is too loud or distorts</td><td>Lower <b>Out</b>. If it goes on, lower the Volume of A and B. Sounds with Drive and a lot of Feedback are the ones that get loudest.</td></tr>
+<tr><td>I move the wheel and nothing happens</td><td>It depends on the sound. In Matrix, choose <b>Mod wheel</b> as the source, and a destination.</td></tr>
+<tr><td>In Mono, a chord lands on another note</td><td>The last note to arrive wins. Write the one you want to hear slightly after the others.</td></tr>
+<tr><td>I saved a cartridge and want the old one back</td><td>The copy is next to it. Move the new file to another folder, then remove the <code>.original</code> or <code>.bak</code> ending from the copy's name.</td></tr></table>
+<h2>What has been tested</h2>
+<p>GB-1 0.9.0 was tested on Windows 11 with FL Studio 20 and REAPER 7. It may work in other DAWs. Still to be tested: aftertouch, and the standalone program with a real MIDI keyboard. Projects you save with this version will open in the next ones.</p>
+<h2>Found a bug?</h2>
+<p>Report it at <b>github.com/MrDorianG/gb-1/issues</b>, with your DAW, your version of Windows and the steps to repeat it.</p>
+<h2>License and credits</h2>
+<p>Idea, design direction and testing by Gary. Sounds by Garyware. GB-1 is free software, under the GNU GPL v3 license, with no warranty of any kind. The music you make with GB-1 is yours.</p>
+<p>The FM engine is based on Dexed and music-synthesizer-for-Android. Some parts are adapted from Surge XT, Vital and Mutable Instruments, and the window uses JUCE. The authors and licenses are in <b>NOTICES.txt</b>.</p>
+<p>GB-1 is an independent project, not affiliated with or endorsed by Yamaha Corporation. DX7 is named only to describe the cartridge format and the type of synthesis.</p>
+{hoja problemas}
+</body></html>

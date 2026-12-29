@@ -66,6 +66,13 @@ target_link_libraries(prueba_ventana PRIVATE GB1 gb1 juce::juce_audio_utils juce
 target_include_directories(prueba_ventana PRIVATE src)
 target_compile_options(prueba_ventana PRIVATE /utf-8)
 
+# Las fotos del manual. Sólo si se las pide
+add_executable(fotos_manual EXCLUDE_FROM_ALL ../herramientas/fotos_manual.cpp)
+target_compile_definitions(fotos_manual PRIVATE JUCE_STANDALONE_APPLICATION=1 JUCE_MODAL_LOOPS_PERMITTED=1)
+target_link_libraries(fotos_manual PRIVATE GB1 gb1 juce::juce_audio_utils juce::juce_recommended_config_flags)
+target_include_directories(fotos_manual PRIVATE src)
+target_compile_options(fotos_manual PRIVATE /utf-8)
+
 # El tamaño de la ventana, hablado con el DAW en crudo, sin JUCE en el medio
 add_executable(prueba_tamano tests/prueba_tamano.cpp)
 target_include_directories(prueba_tamano PRIVATE "${JUCE}/modules/juce_audio_processors/format_types/VST3_SDK")

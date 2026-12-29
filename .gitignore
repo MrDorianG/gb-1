@@ -16,6 +16,8 @@ terceros/sst-*/*
 # Compilación y audio de prueba
 build/
 salida/
+# El manual armado va en la descarga; la fuente está en docs/manual/
+descarga/*.pdf
 *.wav
 *.flp
 # Notas internas

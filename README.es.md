@@ -50,6 +50,8 @@ GB-1 no está firmado, así que Windows puede mostrar un aviso la primera vez qu
 | Formas de LFO | `%APPDATA%\Garyware\GB-1 Shapes` |
 | Cartuchos nuevos | La carpeta del último cartucho que abriste, o `GB-1 Cartridges` en Documentos |
 
+**Manual (PDF, 23 páginas):** [español](https://github.com/MrDorianG/gb-1/releases/download/v0.9.0/GB-1-Manual-ES.pdf) · [inglés](https://github.com/MrDorianG/gb-1/releases/download/v0.9.0/GB-1-Manual-EN.pdf). Cada pantalla, cada efecto y cada perilla, con fotos.
+
 ## Para tener en cuenta
 
 - Probado en Windows 11 con FL Studio 20 y REAPER 7. Puede andar en otros DAW, pero no se probó. No hay versión para macOS ni Linux.

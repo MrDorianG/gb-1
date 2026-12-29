@@ -1,0 +1,461 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><title>GB-1, manual en español</title><meta name="author" content="Garyware"><link rel="stylesheet" href="estilo.css"></head><body>
+
+<section class="hoja tapa">
+<div class="marca">Garyware</div><h1>GB-1</h1>
+<p class="entra">Manual en español. Un sinte con dos motores FM, lado A y lado B, para pianos eléctricos, pads y bajos con movimiento.</p>
+<figure><img src="fotos/main.jpg" alt="El panel de GB-1, en la pestaña Main"></figure>
+<ol><li>Instalar y primer sonido<span>{pag instalar}</span></li><li>La pantalla principal<span>{pag main}</span></li><li>Performances<span>{pag performances}</span></li><li>Voces y cartuchos<span>{pag cartuchos}</span></li><li>Modulación<span>{pag modulacion}</span></li><li>Los once efectos<span>{pag efectos}</span></li><li>Editar una voz<span>{pag editar}</span></li><li>Problemas comunes<span>{pag problemas}</span></li></ol>
+<p class="ver">Versión 0.9.0, de prueba. VST3 y programa independiente para Windows de 64 bits. Gratis y de código abierto.</p>
+</section>
+
+<section class="hoja">
+<h1><i>1</i>Instalar y primer sonido</h1>
+<h2>El plugin</h2>
+<ol><li>Descomprimí el ZIP y cerrá tu DAW.</li>
+<li>Copiá la carpeta <b>GB-1.vst3</b> entera a <code>C:\Program Files\Common Files\VST3</code>. Windows te va a pedir permiso de administrador.</li>
+<li>Abrí tu DAW y volvé a buscar plugins. En FL Studio: <b>Options &gt; Manage plugins &gt; Find plugins</b>.</li>
+<li>Aparece como <b>GB-1</b>, de Garyware, entre los instrumentos.</li></ol>
+<p>Para actualizar, repetí lo mismo y reemplazá la carpeta anterior.</p>
+<h2>Sin DAW</h2>
+<p><b>GB-1.exe</b> es el mismo sinte suelto y no se instala. La placa de sonido y el teclado MIDI se eligen en <b>Options &gt; Audio/MIDI Settings</b>. Al abrirlo, vuelve como lo dejaste la última vez.</p>
+<div class="dato"><p>GB-1 no está firmado. Al abrir GB-1.exe, Windows puede decir que «protegió su PC». Si lo bajaste de la página de Garyware, tocá <b>Más información</b> y después <b>Ejecutar de todas formas</b>.</p></div>
+<h2>Tu primer sonido</h2>
+<ol><li>Tocá unas notas. En el DAW, un GB-1 nuevo empieza con <b>EP Flanger</b>, un piano eléctrico.</li>
+<li>Mové los cuatro macros, abajo a la izquierda: <b>Bright</b>, <b>Length</b>, <b>Flanger</b> y <b>Space</b>. En cada sonido hacen algo distinto, y el nombre dice qué.</li>
+<li>Tocá la pantalla crema de arriba. Se abren las 64 performances que vienen con GB-1.</li>
+<li>Hacé clic en una para escucharla. Con <b>doble clic</b> la elegís y volvés al panel.</li>
+<li>¿La cambiaste y te gustó? <b>Save</b> la guarda con el nombre que quieras.</li></ol>
+<h2>Dónde quedan tus sonidos</h2>
+<p>Pegá <code>%APPDATA%\Garyware</code> en la barra de direcciones de una carpeta de Windows. Para tener una copia de seguridad, alcanza con copiar esa carpeta y la de tus cartuchos.</p>
+<table><tr><th>Qué</th><th>Dónde</th></tr>
+<tr><td>Tus performances</td><td><b>GB-1 Performances</b></td></tr><tr><td>Tus voces</td><td><b>GB-1 Voices</b></td></tr><tr><td>Tus formas de LFO</td><td><b>GB-1 Shapes</b></td></tr>
+<tr><td>Cartuchos nuevos</td><td>La carpeta del último cartucho que abriste, o <b>GB-1 Cartridges</b> en Documentos</td></tr></table>
+{hoja instalar}
+
+<section class="hoja">
+<h1><i>2</i>La pantalla principal</h1>
+<p class="entra">GB-1 son dos sintes en uno: el lado A, verde, y el lado B, coral.</p>
+{foto main 86% 1:665,49 2:893,14 3:1358,49 4:354,80 5:490,143 6:700,201 7:213,591 8:588,589 9:784,624 10:147,800}
+<ul class="leyenda">
+<li><span>1</span><b>Performance.</b> El sonido completo. Un clic abre la lista; las flechas pasan a la anterior o la siguiente.</li>
+<li><span>2</span><b>Save, deshacer y rehacer.</b> Se puede deshacer casi todo, también abrir otro sonido.</li>
+<li><span>3</span><b>Pestañas.</b> Main para tocar, Edit para la voz, Matrix para la modulación y Effects.</li>
+<li><span>4</span><b>Out.</b> El volumen final, con sus medidores. Se guarda en el proyecto, no en la performance.</li>
+<li><span>5</span><b>Lados A y B.</b> Cada uno con su voz y su mezcla.</li>
+<li><span>6</span><b>Dual, Split y paneo.</b> Cómo se reparten A y B.</li>
+<li><span>7</span><b>Macros.</b> Cuatro perillas que mueven varias cosas a la vez. Un clic en el nombre lo cambia.</li>
+<li><span>8</span><b>Fuentes de modulación.</b> Se arrastran hasta la perilla que quieras mover.</li>
+<li><span>9</span><b>Forma y ajustes</b> de la fuente elegida.</li>
+<li><span>10</span><b>Ruedas y teclado.</b> Bend elige cuántos semitonos llega la rueda de Pitch, de 1 a 24.</li></ul>
+<h2>Cada lado</h2>
+<table><tr><th>Control</th><th>Qué hace</th></tr>
+<tr><td><b>La letra A o B</b></td><td>Prende o apaga ese lado.</td></tr>
+<tr><td><b>La pantalla</b></td><td>Un clic abre la voz en Edit. Con clic derecho, <b>Init side</b> empieza ese lado de cero.</td></tr>
+<tr><td><b>Presets</b></td><td>Cambia sólo la voz de ese lado. Las flechas pasan a la anterior o la siguiente del cartucho.</td></tr>
+<tr><td><b>Mono</b></td><td>Una nota a la vez. Las notas ligadas no vuelven a atacar.</td></tr>
+<tr><td><b>Glide</b></td><td>El sonido se desliza de una nota a la otra. Más alto es más lento.</td></tr>
+<tr><td><b>Pan · Volume</b></td><td>Lugar en el estéreo y volumen.</td></tr>
+<tr><td><b>Detune · Transpose</b></td><td>Afinación, en centésimas y en semitonos. Un poco de Detune en un lado engorda.</td></tr></table>
+{hoja main}
+
+<section class="hoja">
+<h2 style="margin-top:0">Dual y Split</h2>
+{foto split 1:604,153 2:797,153 3:618,205 4:603,481 5:640,517 6:735,762}
+<ul class="leyenda">
+<li><span>1</span><b>Dual.</b> Cada nota suena en A y en B: sirve para sumar capas. Cada lado llega a 16 notas a la vez.</li>
+<li><span>2</span><b>Split.</b> A toca los graves y B, los agudos.</li>
+<li><span>3</span><b>Pantalla de paneo.</b> Arrastrá las bolitas A y B de costado. La ruedita del mouse cambia el volumen de la que tengas debajo.</li>
+<li><span>4</span><b>A | B y Center.</b> El primero manda un lado a cada punta; el segundo deja los dos en el medio.</li>
+<li><span>5</span><b>Split point.</b> Las flechas mueven la nota del corte, que ya es de B.</li>
+<li><span>6</span><b>Marca del corte.</b> También se arrastra. La línea de color muestra qué teclas toca cada lado.</li></ul>
+<h2>Cómo se mueven los controles</h2>
+<table><tr><th>Gesto</th><th>Qué hace</th></tr>
+<tr><td><b>Arrastrar</b> para arriba o abajo</td><td>Cambia el valor.</td></tr>
+<tr><td><b>Ctrl</b> mientras arrastrás</td><td>Diez veces más lento, para ajustar fino.</td></tr>
+<tr><td><b>Ruedita</b> del mouse</td><td>Cambia el valor de a poco.</td></tr>
+<tr><td><b>Doble clic</b></td><td>Vuelve al valor inicial.</td></tr>
+<tr><td><b>Clic derecho</b></td><td><b>Enter value</b>, para escribir el valor con sus unidades: <code>375 ms</code>, <code>1.2k</code>, <code>L 30</code>. Si tu DAW lo permite, ahí también aparecen sus opciones de automatización.</td></tr></table>
+<p>La ventana se agranda o se achica desde la esquina de abajo a la derecha. Si dejás el mouse quieto sobre un botón, muchos muestran una ayuda corta, en inglés.</p>
+{hoja split}
+
+<section class="hoja">
+<h1><i>3</i>Performances</h1>
+<table><tr><th>Nombre</th><th>Qué guarda</th></tr>
+<tr><td><b>Performance</b></td><td>Todo: las dos voces, la mezcla, la modulación, los macros y los efectos.</td></tr>
+<tr><td><b>Voz</b></td><td>El sonido FM de un solo lado, sin mezcla ni efectos.</td></tr>
+<tr><td><b>Cartucho</b></td><td>Un archivo .syx con 32 voces, el formato del Yamaha DX7.</td></tr></table>
+{foto performances 1:130,201 2:122,337 3:1225,157 4:745,137 5:920,137 6:405,218 7:640,686 8:1328,137}
+<ul class="leyenda">
+<li><span>1</span><b>Show.</b> <b>All</b> muestra todas; <b>Favorites</b>, las de la estrella; <b>Mine</b>, las tuyas; <b>Factory</b>, las 64 que vienen con GB-1.</li>
+<li><span>2</span><b>Tag.</b> Deja sólo las de ese tipo. Se combina con Show. Otro clic la saca.</li>
+<li><span>3</span><b>Search.</b> Busca por nombre o por autor.</li>
+<li><span>4</span><b>A-Z o Newest.</b> Por nombre, o las más nuevas primero.</li>
+<li><span>5</span><b>+ New.</b> Empieza de cero: una onda simple en A, con B apagado, sin efectos ni modulación. Se puede deshacer.</li>
+<li><span>6</span><b>Estrella.</b> Un clic la suma a tus favoritas.</li>
+<li><span>7</span><b>Una performance.</b> Un clic la abre y la lista queda a la vista: podés tocar mientras buscás. Doble clic la abre y sale. Clic derecho muestra más opciones.</li>
+<li><span>8</span><b>Done.</b> Vuelve al panel, igual que <b>Back</b>.</li></ul>
+<div class="dato"><p>Las flechas al lado del nombre, arriba, recorren sólo lo que dejaste filtrado. Si elegiste <b>Bass</b>, pasan de bajo en bajo. La pantalla de arriba muestra qué filtro hay puesto.</p></div>
+{hoja performances}
+
+<section class="hoja">
+<h2 style="margin-top:0">Guardar tu sonido</h2>
+<p>Tocá <b>Save</b>, arriba, al lado del nombre.</p>
+{foto guardar 88% 1:686,275 2:1129,275 3:1129,403 4:271,538}
+<ul class="leyenda">
+<li><span>1</span><b>Name.</b> El nombre de tu performance.</li>
+<li><span>2</span><b>Author.</b> El autor. La próxima vez aparece el último que escribiste.</li>
+<li><span>3</span><b>Tag.</b> El tipo de sonido, para encontrarlo después. Una sola.</li>
+<li><span>4</span><b>Save.</b> Si ya tenés una con ese nombre, dice <b>Replace</b> y la reemplaza.</li></ul>
+<h2>Con clic derecho en la lista</h2>
+<table><tr><th>Opción</th><th>Qué hace</th></tr>
+<tr><td><b>Rename</b></td><td>Cambia el nombre, el autor o la etiqueta de una tuya.</td></tr>
+<tr><td><b>Duplicate</b></td><td>Hace una copia tuya. Sirve para partir de una de fábrica, porque ésas no se pisan.</td></tr>
+<tr><td><b>Add to favorites</b></td><td>Lo mismo que la estrella.</td></tr>
+<tr><td><b>Show file</b></td><td>Abre la carpeta donde está el archivo.</td></tr>
+<tr><td><b>Delete…</b></td><td>Pregunta y manda la tuya a la papelera.</td></tr></table>
+<h2>Compartir un sonido</h2>
+<p>Pasá el archivo <code>.gb1</code> que muestra <b>Show file</b>: lleva todo adentro, también las voces. Si te pasan uno, copialo en <b>GB-1 Performances</b>, dentro de <code>%APPDATA%\Garyware</code>.</p>
+<h2>Empezar de cero</h2>
+<p>Hay tres maneras, y todas se pueden deshacer:</p>
+<ul><li><b>+ New</b>, en la lista.</li><li><b>Init performance</b>, con clic derecho en el nombre de arriba. Hace lo mismo.</li><li><b>Init side A</b> o <b>Init side B</b>, con clic derecho en la pantalla de color de ese lado. El otro lado no cambia.</li></ul>
+<div class="dato"><p>Tu DAW guarda el sonido entero dentro del proyecto, aunque no uses <b>Save</b>. Save sirve para usarlo en otros proyectos.</p></div>
+{hoja guardar}
+
+<section class="hoja">
+<h1><i>4</i>Voces y cartuchos</h1>
+<p>Tocá <b>Presets</b> en A o en B. GB-1 trae tres cartuchos: <b>GB-1 Factory</b>, <b>GB-1 Digital 90</b> y <b>GB-1 Oddities</b>.</p>
+{foto biblioteca 94% 1:490,157 2:314,243 3:590,229 4:1225,157 5:332,556 6:332,623 7:332,701 8:1328,137}
+<ul class="leyenda">
+<li><span>1</span><b>A y B.</b> Para qué lado es la voz, sin salir de la lista.</li>
+<li><span>2</span><b>DX7 cartridges.</b> Los cartuchos. Un clic muestra sus voces.</li>
+<li><span>3</span><b>Las 32 voces.</b> Un clic la carga; doble clic la carga y sale.</li>
+<li><span>4</span><b>Search.</b> Busca en todos los cartuchos y en tus voces.</li>
+<li><span>5</span><b>Open .syx.</b> Abre un cartucho de DX7 de tu PC. Aparecen también los demás de esa carpeta.</li>
+<li><span>6</span><b>+ New cartridge.</b> Crea uno tuyo, con 32 lugares iniciales.</li>
+<li><span>7</span><b>My voices.</b> Tus voces sueltas, sin cartucho.</li>
+<li><span>8</span><b>Done.</b> Vuelve al panel.</li></ul>
+<h2>Guardar una voz</h2>
+<ol><li>En <b>Edit</b>, tocá <b>Save voice</b> y escribí un nombre de hasta 10 letras.</li>
+<li>Elegí un cartucho y un lugar, o <b>Save to My voices</b>. Si el lugar está ocupado, GB-1 pregunta antes de reemplazar.</li></ol>
+<p>Con clic derecho en un cartucho creado en GB-1 podés usar <b>Rename</b> y <b>Delete</b>.</p>
+<div class="dato"><p><b>Copias de seguridad.</b> Los tres de fábrica no se modifican. En uno bajado sí podés guardar: la primera vez queda el original al lado, con el final <code>.syx.original</code>, y cada vez que guardás queda la versión anterior como <code>.syx.bak</code>.</p>
+<p><b>Qué no entra en un .syx.</b> La mezcla, los efectos, los macros y la modulación de GB-1: para eso está la performance. Un operador apagado se guarda con Level en 0.</p></div>
+{hoja cartuchos}
+
+<section class="hoja">
+<h1><i>5</i>Modulación</h1>
+<p class="entra">Modular es hacer que algo se mueva solo, o que muchas cosas se muevan juntas. En GB-1 se hace arrastrando.</p>
+{foto arrastrar 84% 1:499,579 2:80,392 3:344,374 4:352,505}
+<ol><li>Agarrá una fuente de los puntitos. Acá, el LFO 2.</li>
+<li>Soltala sobre una perilla: las que aceptan se marcan. Si está en Edit o en Effects, quedate un momento sobre esa pestaña, sin soltar, y se abre.</li>
+<li>Aparece un <b>punto ámbar</b>. Arrastralo para arriba o abajo y cambiás cuánto se mueve. Doble clic la saca.</li>
+<li>El <b>arco</b> muestra el recorrido y el puntito blanco, por dónde va ahora.</li></ol>
+<p>Si apretás <b>Shift</b> al soltar la fuente, entra en <b>Bipolar</b>: mueve para los dos lados de donde está la perilla, en vez de uno solo.</p>
+<h2>Las fuentes</h2>
+{foto fuentes 1:143,31 2:163,77 3:403,12 4:403,59 5:403,106 6:589,16 7:735,16 8:589,86 9:735,86}
+<ul class="leyenda">
+<li><span>1</span><b>Macros.</b> Los movés vos, o tu DAW. Un clic en el nombre lo cambia.</li>
+<li><span>2</span><b>Los puntitos.</b> De ahí se arrastra. En ámbar, ya mueve algo.</li>
+<li><span>3</span><b>LFO 1 a 4.</b> Se repiten: vibrato, trémolo, ritmos.</li>
+<li><span>4</span><b>ENV 1 y 2.</b> Arrancan con cada nota: ataques, barridos.</li>
+<li><span>5</span><b>RND 1 y 2.</b> Al azar, sin parar.</li>
+<li><span>6</span><b>Random.</b> Un valor al azar para cada nota.</li>
+<li><span>7</span><b>Velocity.</b> Según la fuerza con que tocás.</li>
+<li><span>8</span><b>Keyboard.</b> Según la altura de la nota.</li>
+<li><span>9</span><b>Aftertouch.</b> Al apretar más una tecla ya tocada, si tu teclado lo tiene.</li></ul>
+<p>Hay una más, <b>Mod wheel</b>, la rueda de modulación: se elige en la lista de Matrix.</p>
+{hoja modulacion}
+
+<section class="hoja">
+<h2 style="margin-top:0">Los LFO</h2>
+<p>Un clic en <b>LFO 1</b> a <b>4</b> muestra sus ajustes, a la derecha.</p>
+{foto lfo 1:978,24 2:1048,14 3:1198,14 4:1294,14 5:1016,66 6:1078,66 7:1140,66 8:1202,66 9:1264,66 10:1326,66}
+<table class="ancha"><tr><th style="width:30mm">Control</th><th>Qué hace</th></tr>
+<tr><td><b>1 · Dibujo</b></td><td>La forma, con un punto que muestra por dónde va. Un clic la abre en grande.</td></tr>
+<tr><td><b>2 · Forma</b></td><td>Las flechas pasan por las básicas, las doce de GB-1 y las tuyas.</td></tr>
+<tr><td><b>3 · Modo</b></td><td><b>Free:</b> nunca se detiene. <b>Trigger:</b> vuelve a empezar con cada nota. <b>One shot:</b> una sola vuelta por nota, como una envolvente dibujada por vos.</td></tr>
+<tr><td><b>4 · Sync</b></td><td>Sigue el tempo de tu proyecto. Rate pasa a ser una división, de 1/32 a 4 compases. <b>T</b> es tresillo y el punto, puntillo. <b>Freeze</b> lo deja quieto donde está.</td></tr>
+<tr><td><b>5 · Rate</b></td><td>La velocidad: de una vuelta cada 20 segundos a 100 por segundo.</td></tr>
+<tr><td><b>6 · Phase</b></td><td>En qué punto de la forma empieza.</td></tr>
+<tr><td><b>7 · Delay</b></td><td>Cuánto espera desde que tocás la nota, hasta 4 segundos.</td></tr>
+<tr><td><b>8 · Fade in</b></td><td>Cuánto tarda en llegar a toda su fuerza, hasta 4 segundos. Con Delay, da un vibrato que aparece de a poco.</td></tr>
+<tr><td><b>9 · Smooth</b></td><td>Ablanda las esquinas. Útil si una forma con saltos hace clics.</td></tr>
+<tr><td><b>10 · Amount</b></td><td>Cuánto actúa sobre todo lo que mueve. Un macro sobre Amount hace crecer el vibrato completo.</td></tr></table>
+<h2>Para qué sirve cada modo</h2>
+<table class="ancha"><tr><th style="width:30mm">Quiero…</th><th>Probá</th></tr>
+<tr><td>Un vaivén lento</td><td><b>Free</b>, con Rate bajo, a Pan o a Cutoff del Filter. Todas las notas se mueven juntas.</td></tr>
+<tr><td>Que cada nota abra igual</td><td><b>Trigger</b>: el movimiento empieza siempre desde el mismo punto.</td></tr>
+<tr><td>Un golpe por nota</td><td><b>One shot</b>, con una forma que baja, a Level de un Modulator.</td></tr>
+<tr><td>Un ritmo parejo</td><td><b>Sync</b>, con una división, y una forma con escalones a Volume.</td></tr></table>
+<p>Si un LFO no parece hacer nada, mirá tres cosas: que <b>Amount</b> no esté en 0, que el punto ámbar tenga arco y que Rate no esté en <b>Freeze</b>.</p>
+{hoja lfo}
+
+<section class="hoja">
+<h2 style="margin-top:0">Dibujar tu forma</h2>
+<p>Un clic en el dibujo del LFO lo abre en grande. Mientras tocás, el punto blanco muestra por dónde va.</p>
+{foto forma 1:571,243 2:332,398 3:1090,241 4:1328,309 5:1090,470 6:1328,201 7:903,137 8:1113,137}
+<ul class="leyenda">
+<li><span>1</span><b>Puntos.</b> Se arrastran. Doble clic agrega o saca uno.</li>
+<li><span>2</span><b>Puntitos del medio.</b> Doblan la línea.</li>
+<li><span>3</span><b>Draw.</b> Mover puntos, o pintar con escalones, rampas o triángulos.</li>
+<li><span>4</span><b>Grid.</b> En cuántas partes se divide al pintar.</li>
+<li><span>5</span><b>Shapes.</b> Las formas listas y las tuyas.</li>
+<li><span>6</span><b>Round.</b> Redondea todo.</li>
+<li><span>7</span><b>Copy LFO y Paste LFO.</b> Pasan la forma y sus ajustes a otro LFO.</li>
+<li><span>8</span><b>Save shape.</b> La guarda para cualquier proyecto.</li></ul>
+<h2>Un ritmo, paso a paso</h2>
+<ol><li>Arrastrá <b>LFO 2</b> a <b>Volume</b> de A. Llevá esa perilla a 0 y subí el punto ámbar: ahora el volumen lo maneja el LFO.</li>
+<li>Prendé <b>Sync</b> y poné Rate en <b>1 bar</b>: la forma dura un compás.</li>
+<li>Abrí el dibujo. En <b>Grid</b> elegí <b>16</b> y en <b>Draw</b>, el segundo botón, el escalón.</li>
+<li>Pintá arrastrando sobre la grilla. La altura es la fuerza de cada paso; abajo del todo es silencio.</li>
+<li>Si los cortes hacen clic, subí un poco <b>Smooth</b>.</li>
+<li>¿Te gustó? <b>Save shape</b>, y queda en la lista de Shapes.</li></ol>
+<h2>Los cinco botones de Draw</h2>
+<table><tr><td><b>Puntos</b></td><td>Mover, agregar y doblar, a mano.</td></tr>
+<tr><td><b>Escalón</b></td><td>Pinta pasos planos. Para secuencias y cortes.</td></tr>
+<tr><td><b>Rampa que sube</b></td><td>Cada paso arranca abajo y crece.</td></tr>
+<tr><td><b>Rampa que baja</b></td><td>Cada paso golpea y cae. Suena a pulso o a bombeo.</td></tr>
+<tr><td><b>Triángulo</b></td><td>Cada paso sube y baja.</td></tr></table>
+<p>Cada pasada del pincel se deshace de una vez. Lo que no pintás queda como estaba.</p>
+{hoja formas}
+
+<section class="hoja">
+<h2 style="margin-top:0">Las envolventes</h2>
+<p>Una envolvente es un recorrido que empieza con cada nota y termina al soltarla. Un clic en <b>ENV 1</b> o <b>2</b> muestra sus perillas.</p>
+<div class="par"><div>{foto env}</div><table>
+<tr><td><b>Delay</b></td><td>Espera antes de arrancar.</td></tr>
+<tr><td><b>Attack</b></td><td>Cuánto tarda en subir hasta arriba.</td></tr>
+<tr><td><b>Decay</b></td><td>Cuánto tarda en bajar hasta Sustain.</td></tr>
+<tr><td><b>Sustain</b></td><td>La altura que mantiene mientras apretás.</td></tr>
+<tr><td><b>Release</b></td><td>Cuánto tarda en volver a cero al soltar.</td></tr></table></div>
+<p>Delay, Attack, Decay y Release llegan a 5 segundos. Un clic en el dibujo la abre en grande:</p>
+{foto envolvente 92% 1:110,452 2:240,207 3:198,383 4:400,335 5:501,290 6:715,487}
+<ul class="leyenda">
+<li><span>1</span><b>Delay.</b> Arrastralo de costado.</li>
+<li><span>2</span><b>Attack.</b> Más a la derecha, más lento.</li>
+<li><span>3</span><b>Puntitos del medio.</b> Doblan cada tramo. Doble clic lo endereza.</li>
+<li><span>4</span><b>Decay y Sustain.</b> De costado, el tiempo; para arriba o abajo, la altura.</li>
+<li><span>5</span><b>Línea de puntos.</b> El momento en que soltás la tecla.</li>
+<li><span>6</span><b>Release.</b> Dónde llega a cero.</li></ul>
+<h2>RND, el azar</h2>
+<div class="par"><div>{foto rnd}</div><table>
+<tr><td><b>Tipo</b></td><td>Las flechas lo cambian: ver abajo.</td></tr>
+<tr><td><b>Rate y Sync</b></td><td>Cada cuánto cambia, o en una división del tempo.</td></tr>
+<tr><td><b>Delay</b></td><td>Espera desde que tocás la nota.</td></tr>
+<tr><td><b>Fade in</b></td><td>Tarda en llegar a toda su fuerza.</td></tr>
+<tr><td><b>Smooth</b></td><td>Sólo en Steps: suaviza los saltos.</td></tr></table></div>
+<table><tr><th>Tipo</th><th>Cómo se mueve</th></tr>
+<tr><td><b>Smooth</b></td><td>Pasa de un valor al azar a otro sin saltos. Para pads que nunca se repiten igual.</td></tr>
+<tr><td><b>Steps</b></td><td>Salta de un valor a otro. Con Sync, hace secuencias al azar.</td></tr>
+<tr><td><b>Waves</b></td><td>Sube y baja como una ola, cada vez con otra altura.</td></tr>
+<tr><td><b>Chaos</b></td><td>Un vaivén irregular, difícil de predecir.</td></tr></table>
+{hoja env}
+
+<section class="hoja">
+<h2 style="margin-top:0">La pestaña Matrix</h2>
+<p>Muestra todas las modulaciones juntas, una por renglón. Entran hasta 64. Las que arrastrás aparecen acá solas.</p>
+{foto matrix 1:180,207 2:368,207 3:472,207 4:630,207 5:1145,207 6:1250,207 7:1093,137 8:1214,137}
+<ul class="leyenda">
+<li><span>1</span><b>Source.</b> Qué mueve. Un clic abre la lista de fuentes.</li>
+<li><span>2</span><b>Amount.</b> Cuánto mueve. Si es negativo, mueve al revés.</li>
+<li><span>3</span><b>Bipolar.</b> Para los dos lados, o para uno solo.</li>
+<li><span>4</span><b>Destination.</b> Qué perilla se mueve.</li>
+<li><span>5</span><b>Mute.</b> La calla sin borrarla.</li>
+<li><span>6</span><b>Remove.</b> La borra.</li>
+<li><span>7</span><b>Mute all.</b> Calla todas, para comparar con el sonido quieto. Otro clic las prende a todas.</li>
+<li><span>8</span><b>Clear all.</b> Borra todas. Se puede deshacer.</li></ul>
+<p>Al final de la lista, <b>+ New modulation</b> agrega un renglón. También se puede mover a los propios moduladores: por ejemplo, Rate de un LFO con un macro.</p>
+<h2>Tres recetas para probar</h2>
+<table class="ancha"><tr><th style="width:33mm">Resultado</th><th>Cómo</th></tr>
+<tr><td><b>Un macro de brillo</b></td><td>En Edit, buscá un operador que diga <b>Modulator</b>. Arrastrá Macro 1 a su perilla Level. Si el macro ya mueve algo, usá otro. Después cambiale el nombre: <b>Bright</b>.</td></tr>
+<tr><td><b>Un pad que respira</b></td><td>LFO 1 en Sine, con Rate muy bajo, a Pan de A. LFO 2, un poco más rápido, a Pan de B. Los dos con <b>Shift</b> al soltar, para que vayan a los dos costados.</td></tr>
+<tr><td><b>Un bajo que abre</b></td><td>Poné un <b>Filter</b> primero en Effects y bajá Cutoff. Arrastrá ENV 1 a Cutoff, subí el punto ámbar y acortá Decay.</td></tr></table><div class="dato"><p><b>Una sola o por nota.</b> En la voz de Edit, cada nota tiene su propia envolvente. La mezcla y los efectos son compartidos, así que siguen a la última nota tocada. La excepción es el Filter: si es el primer efecto encendido de ese lado y lo mueve algo propio de cada nota, cada una tiene su filtro. La pantalla del Filter dice <b>Per note</b>.</p></div>
+{hoja matrix}
+
+<section class="hoja">
+<h1><i>6</i>Los once efectos</h1>
+<p class="entra">Hay seis lugares. En cada uno podés poner cualquiera de los once efectos, también repetidos.</p>
+{foto efectos 1:868,138 2:1200,138 3:150,195 4:641,266 5:894,195 6:971,300 7:948,379 8:535,440 9:1326,706 10:1029,441}
+<ul class="leyenda">
+<li><span>1</span><b>Deslizador.</b> A la vista entran cuatro. Arrastralo para ver los otros dos.</li>
+<li><span>2</span><b>All effects.</b> Apaga todos juntos, para comparar. Cada uno recuerda su On.</li>
+<li><span>3</span><b>Mover.</b> De los puntitos, o del nombre, se arrastra a otro lugar. Se lleva sus perillas y sus modulaciones.</li>
+<li><span>4</span><b>Nombre.</b> Un clic abre la lista de efectos. Las flechas pasan al siguiente.</li>
+<li><span>5</span><b>On.</b> Prende o apaga sólo ése.</li>
+<li><span>6</span><b>Pantalla.</b> Dibuja lo que hacen las perillas.</li>
+<li><span>7</span><b>Tempo sync.</b> Sigue el tempo de tu proyecto: Rate o Time pasa a ser una división.</li>
+<li><span>8</span><b>Perillas.</b> Todas se pueden modular. En las páginas que siguen está qué hace cada una.</li>
+<li><span>9</span><b>A, A + B o B.</b> Qué lado pasa por ahí. Así podés poner Reverb sólo en el piano y dejar el bajo seco.</li>
+<li><span>10</span><b>Orden.</b> El sonido pasa de izquierda a derecha.</li></ul>
+<h2>Tres perillas que se repiten</h2>
+<table><tr><td><b>Mix</b></td><td>Cuánto efecto se mezcla con el sonido original. En 0 % no se oye el efecto.</td></tr>
+<tr><td><b>Low Cut</b></td><td>Saca los graves sólo de lo que agrega el efecto. El sonido original queda entero.</td></tr>
+<tr><td><b>Tone</b></td><td>El brillo de lo que agrega el efecto. Más bajo es más oscuro.</td></tr></table>
+<h2>El orden cambia el sonido</h2>
+<p>Un comienzo que funciona: Drive, Filter o EQ primero; después Chorus, Phaser o Flanger; al final, Delay y Reverb. Drive después de Reverb también vale: ensucia toda la cola.</p>
+<div class="dato"><p>Si automatizás un efecto desde el DAW, la automatización es del lugar, no del efecto. Si después lo movés, no lo sigue.</p></div>
+{hoja efectos}
+
+<section class="hoja">
+<div class="fx"><div>{foto chorus}</div><div><h2>Chorus</h2><p>Suma copias apenas desafinadas. Ensancha pianos y pads.</p><table><tr><td><b>Rate</b></td><td>Velocidad del vaivén, de 0,05 a 10 Hz. Lento suena amplio; rápido, tembloroso.</td></tr><tr><td><b>Mix</b></td><td>Cuánto se oyen las copias.</td></tr><tr><td><b>Depth</b></td><td>Cuánto se desafinan.</td></tr><tr><td><b>Width</b></td><td>Cuánto se separan la izquierda y la derecha.</td></tr><tr><td><b>Tone</b></td><td>El brillo de las copias.</td></tr><tr><td><b>Low Cut</b></td><td>Saca los graves de las copias, para que el bajo quede firme.</td></tr></table></div></div><div class="fx"><div>{foto phaser}</div><div><h2>Phaser</h2><p>Un barrido suave que va y viene, como un remolino.</p><table><tr><td><b>Rate</b></td><td>Velocidad del barrido.</td></tr><tr><td><b>Mix</b></td><td>Cuánto se marca el efecto.</td></tr><tr><td><b>Depth</b></td><td>Cuánto se aleja del centro, para los dos lados.</td></tr><tr><td><b>Feedback</b></td><td>Lo hace más marcado y resonante. En negativo cambia de color.</td></tr><tr><td><b>Center</b></td><td>La frecuencia del medio del barrido, de 100 Hz a 8 kHz.</td></tr><tr><td><b>Stereo</b></td><td>Adelanta un lado respecto del otro: el barrido se abre.</td></tr></table></div></div><div class="fx"><div>{foto flanger}</div><div><h2>Flanger</h2><p>Un barrido más metálico, como un avión que pasa.</p><table><tr><td><b>Rate</b></td><td>Velocidad del barrido.</td></tr><tr><td><b>Mix</b></td><td>Cuánto se marca el efecto.</td></tr><tr><td><b>Depth</b></td><td>Qué tan largo es el recorrido.</td></tr><tr><td><b>Feedback</b></td><td>Más alto, más metálico. En negativo cambia de color.</td></tr><tr><td><b>Center</b></td><td>La frecuencia del medio, de 60 Hz a 4 kHz. Más bajo suena más hueco.</td></tr><tr><td><b>Stereo</b></td><td>Adelanta un lado respecto del otro.</td></tr></table></div></div>
+{hoja fx1}
+
+<section class="hoja">
+<div class="fx"><div>{foto tremolo}</div><div><h2>Tremolo</h2><p>Sube y baja el volumen, solo y parejo.</p><table><tr><td><b>Rate</b></td><td>Velocidad.</td></tr><tr><td><b>Depth</b></td><td>Cuánto baja el volumen en cada vuelta.</td></tr><tr><td><b>Shape</b></td><td>La forma: <b>Sine</b> es suave; <b>Tri</b>, <b>Saw</b>, <b>Sqr</b> y <b>Pulse</b> son cada vez más cortadas. Entre una y otra se mezclan.</td></tr><tr><td><b>Stereo</b></td><td>En 0 % los dos lados se mueven juntos. En 100 % el sonido va de un lado al otro.</td></tr><tr><td><b>Mix</b></td><td>Achica todo el efecto.</td></tr></table></div></div><div class="fx"><div>{foto drive}</div><div><h2>Drive</h2><p>Satura, desde un poco de calor hasta ruido. Las flechas del medio eligen entre doce tipos.</p><table><tr><td><b>Drive</b></td><td>Cuánto empuja. Al subirla, el volumen se compensa en parte solo.</td></tr><tr><td><b>Mix</b></td><td>Bajala para sumar suciedad sin perder el sonido limpio.</td></tr><tr><td><b>Tone</b></td><td>El brillo de lo saturado, de 300 Hz a 18 kHz.</td></tr><tr><td><b>Level</b></td><td>El volumen de lo saturado, de -24 a +16 dB.</td></tr></table><p style="margin-top:1.8mm"><b>Soft</b>, <b>OJD</b> y <b>Asymmetric</b> redondean. <b>Hard</b> y <b>Fuzz</b> cortan más duro. <b>Full Wave</b> y <b>Half Wave</b> dan vuelta o sacan media onda. <b>Single Fold</b>, <b>Double Fold</b>, <b>West Coast</b> y <b>Sine</b> doblan la onda. <b>Digital</b> la hace escalones.</p></div></div><div class="fx"><div>{foto eq}</div><div><h2>EQ</h2><p>Sube o baja graves, medios y agudos.</p><table><tr><td><b>Low</b></td><td>Los graves, 15 dB para cada lado.</td></tr><tr><td><b>High</b></td><td>Los agudos, 15 dB para cada lado.</td></tr><tr><td><b>Mid</b></td><td>Los medios, 15 dB para cada lado.</td></tr><tr><td><b>Mid Freq</b></td><td>Qué medio toca, de 200 Hz a 6 kHz.</td></tr><tr><td><b>Mid Q</b></td><td>Qué tan angosto es ese medio. Alto toca una sola zona; bajo, muchas.</td></tr><tr><td><b>Level</b></td><td>El volumen final, 12 dB para cada lado.</td></tr></table></div></div>
+{hoja fx2}
+
+<section class="hoja">
+<div class="fx"><div>{foto filter}</div><div><h2>Filter</h2><p>Deja pasar una parte del sonido. Las flechas del medio eligen entre trece tipos.</p><table><tr><td><b>Cutoff</b></td><td>Dónde corta, de 20 Hz a 20 kHz. Es la perilla para modular.</td></tr><tr><td><b>Resonance</b></td><td>Marca la zona del corte. Muy alta, algunos tipos silban.</td></tr><tr><td><b>Mix</b></td><td>Cuánto se oye lo filtrado.</td></tr><tr><td><b>Level</b></td><td>El volumen, de -24 a +6 dB.</td></tr></table><p style="margin-top:1.8mm"><b>LP</b> saca agudos: hay seis, con distinto carácter. <b>HP</b> saca graves, <b>BP</b> deja una franja y <b>Notch</b> la quita; 24 dB corta más que 12. <b>Comb +</b> y <b>Comb −</b> suenan a tubo o cuerda. Si la pantalla dice <b>Per note</b>, cada nota tiene su filtro.</p></div></div><div class="fx"><div>{foto delay}</div><div><h2>Delay</h2><p>Repite lo que tocás.</p><table><tr><td><b>Time</b></td><td>El tiempo entre repeticiones, de 10 ms a 2 s. Si la movés mientras suena, cambia el tono, como una cinta.</td></tr><tr><td><b>Mix</b></td><td>El volumen de las repeticiones.</td></tr><tr><td><b>Feedback</b></td><td>Cuántas repeticiones hay.</td></tr><tr><td><b>Ping Pong</b></td><td>En 100 % rebotan de un lado al otro.</td></tr><tr><td><b>Tone</b></td><td>Cada repetición sale un poco más oscura.</td></tr><tr><td><b>Low Cut</b></td><td>Cada repetición sale con menos graves.</td></tr></table></div></div><div class="fx"><div>{foto reverb}</div><div><h2>Reverb</h2><p>El sonido de un espacio, desde una pieza hasta una catedral.</p><table><tr><td><b>Decay</b></td><td>Cuánto dura la cola, de 0,3 a 12 segundos.</td></tr><tr><td><b>Mix</b></td><td>Cuánto espacio se oye.</td></tr><tr><td><b>Size</b></td><td>El tamaño del lugar.</td></tr><tr><td><b>Pre-delay</b></td><td>Cuánto tarda en empezar, hasta 100 ms. Separa el ataque de la cola.</td></tr><tr><td><b>Damp</b></td><td>El brillo de la cola. Más bajo es más oscuro.</td></tr><tr><td><b>Low Cut</b></td><td>Saca graves de la cola, para que no embarre.</td></tr></table></div></div>
+{hoja fx3}
+
+<section class="hoja">
+<div class="fx"><div>{foto crush}</div><div><h2>Crush</h2><p>Baja la calidad del sonido, como un sampler viejo.</p><table><tr><td><b>Bits</b></td><td>La precisión, de 16 a 4. Con menos, más ruido y aspereza.</td></tr><tr><td><b>Mix</b></td><td>Cuánto se oye lo roto.</td></tr><tr><td><b>Rate</b></td><td>Cuántas muestras toma, de 48 kHz a 30 Hz. Más bajo agrega agudos falsos y metálicos.</td></tr><tr><td><b>Level</b></td><td>El volumen de lo roto, 12 dB para cada lado.</td></tr></table></div></div><h2>Compressor</h2>
+<p>Empareja el volumen: baja lo fuerte y sube lo flojo. En <b>3 Bands</b> trabaja por separado con agudos, medios y graves, y suena denso y presente.</p>
+<div class="dos" style="grid-template-columns:62mm 1fr">{foto compressor-0 1:141,132 2:92,134 3:14,160 4:219,105 5:48,300 6:18,366}
+<ul class="leyenda" style="columns:1">
+<li><span>1</span><b>Punto lleno.</b> Baja lo fuerte. De costado, desde qué volumen; para arriba o abajo, cuánto.</li>
+<li><span>2</span><b>Punto hueco.</b> Lo mismo, pero sube lo flojo.</li>
+<li><span>3</span><b>Barra.</b> Lo que sale. La rayita es lo que entra y el número, cuánto cambió.</li>
+<li><span>4</span><b>Volumen de cada banda.</b> High, Mid y Low, 24 dB para cada lado.</li>
+<li><span>5</span><b>Modo.</b> 3 Bands, 2 Bands, 1 Band o Limiter.</li>
+<li><span>6</span><b>Attack</b> es cuánto tarda en actuar, de 0,1 a 100 ms: más lento deja pasar el golpe. <b>Release</b>, cuánto tarda en soltar, de 1 a 1000 ms. <b>Mix</b> suma el sonido original.</li></ul></div>
+<p>Los puntos se ajustan fino con <b>Ctrl</b> y vuelven a su lugar con doble clic. Con clic derecho, <b>Enter threshold</b> y <b>Enter ratio</b> aceptan un número.</p>
+{hoja fx4}
+
+<section class="hoja">
+<h2 style="margin-top:0">Los otros tres modos del Compressor</h2>
+<div class="tres"><div>{foto compressor-1}<p><b>2 Bands.</b> Graves y agudos. <b>Split</b> elige dónde se dividen, de 80 Hz a 5 kHz. Útil para sujetar el bajo sin tocar el resto.</p></div>
+<div>{foto compressor-2}<p><b>1 Band.</b> Todo junto, el más natural. La línea muestra cuánto sale para cada volumen que entra. <b>Level</b> es el volumen final.</p></div>
+<div>{foto compressor-3}<p><b>Limiter.</b> Un techo. <b>Gain</b> sube el volumen y <b>Ceiling</b> es el máximo, que no se pasa. La línea de puntos también se arrastra.</p></div></div>
+<h2>Cómo usarlo la primera vez</h2>
+<ol><li>Ponelo al final y elegí <b>1 Band</b>.</li>
+<li>Tocá y arrastrá el punto lleno hacia la izquierda hasta que el número de arriba baje unos 5 dB en las notas fuertes.</li>
+<li>Subí <b>Level</b> hasta que suene tan fuerte como antes. Compará con <b>On</b>.</li>
+<li>Si perdió golpe, subí <b>Attack</b>.</li></ol>
+<div class="dato"><p>En <b>3 Bands</b> empieza levantando mucho lo flojo. Si suena demasiado, bajá <b>Mix</b> antes de tocar los puntos.</p></div>
+<h2>Cuál usar</h2>
+<table><tr><th>Quiero…</th><th>Probá</th></tr>
+<tr><td>Un piano más ancho</td><td>Chorus con Rate bajo y Width alto.</td></tr>
+<tr><td>Movimiento lento en un pad</td><td>Phaser, con Rate bajo, y Reverb con Decay largo.</td></tr>
+<tr><td>Un bajo que se oiga en parlantes chicos</td><td>Drive, con Mix a la mitad.</td></tr>
+<tr><td>Que el bajo no tape la mezcla</td><td>Low Cut en Chorus, Delay y Reverb.</td></tr>
+<tr><td>Ritmo en una nota larga</td><td>Tremolo con Tempo sync y Shape en Sqr.</td></tr>
+<tr><td>Que nada se pase de volumen</td><td>Compressor, último y en Limiter.</td></tr></table>
+{hoja fx5}
+
+<section class="hoja">
+<h1><i>7</i>Editar una voz</h1>
+<p class="entra">La síntesis FM hace sonidos complejos con ondas simples: una le cambia la forma a la otra, muy rápido. Con cuatro ideas alcanza para empezar.</p>
+<div class="dos" style="grid-template-columns:62mm 1fr;align-items:center"><svg viewBox="0 0 300 230" role="img" aria-label="Un modulador, arriba, cambia a una portadora, abajo, que es la que se oye">
+<rect x="20" y="12" width="110" height="58" rx="8" fill="#e4dccd" stroke="#2a231d" stroke-width="2.5"/><text x="75" y="49" text-anchor="middle" font-size="22" fill="#2a231d">Modulator</text>
+<path d="M75 70V116M67 106l8 11 8-11" fill="none" stroke="#2a231d" stroke-width="2.5"/>
+<rect x="20" y="120" width="110" height="58" rx="8" fill="#4dbfb1" stroke="#2a231d" stroke-width="2.5"/><text x="75" y="157" text-anchor="middle" font-size="22" fill="#12312d">Carrier</text>
+<path d="M75 178V214M67 204l8 11 8-11" fill="none" stroke="#2a231d" stroke-width="2.5"/>
+<text x="146" y="47" font-size="19" fill="#6b5f55">No sale: da brillo</text><text x="146" y="155" font-size="19" fill="#6b5f55">Sale: da volumen</text><text x="96" y="214" font-size="19" fill="#6b5f55">Salida</text></svg>
+<ol><li>Hay seis <b>operadores</b>. Cada uno es una onda simple con su propia envolvente.</li><li>El <b>algoritmo</b> dice cómo se conectan.</li><li>En un <b>Carrier</b>, Level es volumen. En un <b>Modulator</b>, Level es brillo.</li><li>La <b>frecuencia</b> de un modulador decide el color: relaciones enteras suenan a cuerda o piano; las que no, a campana o metal.</li></ol></div>
+<h2>Tres maneras de aprender escuchando</h2>
+<ol><li>Abrí una performance que te guste y entrá a <b>Edit</b>. Apagá los operadores de a uno, con <b>On</b>, y escuchá qué falta.</li><li>Elegí un <b>Modulator</b> y movele <b>Level</b>, de a poco. Es el cambio que más se oye.</li><li>Empezá con <b>Init side A</b>: suena un solo operador, sin nada encima. Subile <b>Level</b> al operador 2 y movele <b>Coarse</b>. Ahí se entiende qué hace un modulador.</li></ol>
+<p>Si te perdiste, deshacé con la flecha de arriba. Cuando te guste, <b>Save voice</b> guarda la voz y <b>Save</b>, el sonido completo.</p>
+<h2>Cuatro cambios para empezar</h2>
+<table class="ancha"><tr><th style="width:48mm">Quiero que suene…</th><th>Probá esto</th></tr>
+<tr><td>Más brillante o más oscuro</td><td>Level de un <b>Modulator</b>, de a poco.</td></tr>
+<tr><td>Más corto o más largo</td><td>En la envolvente de cada <b>Carrier</b>: <b>R2</b> y <b>R3</b> mientras apretás; <b>R4</b> al soltar. Más alto es más rápido.</td></tr>
+<tr><td>Más áspero</td><td><b>Feedback</b>, al lado del algoritmo.</td></tr>
+<tr><td>Más metálico</td><td><b>Fine</b> de un <b>Modulator</b>.</td></tr></table>
+{hoja editar}
+
+<section class="hoja">
+<h2 style="margin-top:0">La pestaña Edit</h2>
+<p>Arriba están los seis operadores. La fila del medio muestra el operador elegido, y la de abajo, lo que es de toda la voz.</p>
+{foto edit 1:52,143 2:700,143 3:1225,143 4:264,222 5:220,301 6:686,301 7:972,301 8:1328,301 9:165,524 10:492,524 11:1012,524}
+<ul class="leyenda">
+<li><span>1</span><b>Edit A y Edit B.</b> El lado que estás editando.</li>
+<li><span>2</span><b>La voz.</b> Un clic en la letra prende o apaga ese lado. En el resto, abre las voces.</li>
+<li><span>3</span><b>Copy to B y Save voice.</b> Copia la voz entera al otro lado, sin cambiarle la mezcla, o la guarda.</li>
+<li><span>4</span><b>Los seis operadores.</b> Un clic elige cuál se ve abajo.</li>
+<li><span>5</span><b>Operator envelope.</b> Cómo evoluciona ese operador.</li>
+<li><span>6</span><b>Frequency.</b> Su afinación.</li>
+<li><span>7</span><b>Keyboard scaling.</b> Cómo cambia según la nota.</li>
+<li><span>8</span><b>Output.</b> Cuánto sale.</li>
+<li><span>9</span><b>Algorithm.</b> Cómo se conectan los seis.</li>
+<li><span>10</span><b>Pitch envelope.</b> La afinación en el tiempo.</li>
+<li><span>11</span><b>LFO and transpose.</b> El LFO de la voz.</li></ul>
+<h2>Las tarjetas de los operadores</h2>
+<div class="par" style="grid-template-columns:58mm 1fr"><div>{foto edit-carta}</div><table>
+<tr><td><b>Carrier</b></td><td>Se oye. Lleva el color del lado.</td></tr>
+<tr><td><b>Modulator</b></td><td>No se oye: le da brillo a otro. Va en claro.</td></tr>
+<tr><td><b>On</b></td><td>Lo apaga, para oír qué aporta.</td></tr>
+<tr><td><b>La perilla</b></td><td>Su Level, el mismo de Output.</td></tr>
+<tr><td><b>Punto ámbar</b></td><td>Al lado del nombre, algo de ese operador está modulado. En la perilla, está modulado su Level.</td></tr></table></div>
+<p>Con clic derecho en una tarjeta: <b>Copy operator</b>, <b>Paste operator</b> y <b>Paste envelope only</b>. También sirve para pasar de A a B.</p>
+{hoja edit1}
+
+<section class="hoja">
+<h2 style="margin-top:0">Operator envelope</h2>
+{foto edit-env 80%}
+<p>Tiene cuatro niveles, <b>L1</b> a <b>L4</b>, y la velocidad para llegar a cada uno, <b>R1</b> a <b>R4</b>. En las R, más alto es más rápido. Los puntos del dibujo también se arrastran.</p>
+<table><tr><td><b>R1 · L1</b></td><td>El ataque. R1 en 99 golpea al instante; más bajo, entra de a poco.</td></tr>
+<tr><td><b>R2 · L2</b></td><td>El primer cambio, enseguida después del ataque.</td></tr>
+<tr><td><b>R3 · L3</b></td><td>Donde se queda mientras mantenés la tecla. L3 en 0 hace que la nota se apague sola, como en un piano.</td></tr>
+<tr><td><b>R4 · L4</b></td><td>Al soltar la tecla. L4 es también desde dónde arranca la nota: casi siempre va en 0.</td></tr></table>
+<h2>Frequency y Output</h2>
+<div class="par" style="grid-template-columns:52mm 1fr"><div>{foto edit-frec}</div><table>
+<tr><td><b>Ratio</b></td><td>El operador sigue las teclas. <b>x 1.00</b> es la nota que tocás; <b>x 2.00</b>, una octava arriba.</td></tr>
+<tr><td><b>Fixed</b></td><td>La misma frecuencia en todas las teclas. Para percusión y ruidos.</td></tr>
+<tr><td><b>Coarse</b></td><td>En Ratio, el número entero, hasta 31; en 0 vale 0,5. En Fixed elige entre 1, 10, 100 y 1000 Hz.</td></tr>
+<tr><td><b>Fine</b></td><td>Los valores entre dos números enteros. En un Modulator suena a campana o metal.</td></tr>
+<tr><td><b>Detune</b></td><td>Desafina muy poco. Engorda.</td></tr></table></div>
+<div class="par" style="grid-template-columns:40mm 1fr"><div>{foto edit-salida}</div><table>
+<tr><td><b>Level</b></td><td>Cuánto sale. En un Carrier es volumen; en un Modulator, brillo.</td></tr>
+<tr><td><b>Velocity</b></td><td>Cuánto depende de la fuerza, de 0 a 7. En un Modulator, tocar fuerte da más brillo.</td></tr>
+<tr><td><b>LFO Amp</b></td><td>Cuánto lo mueve el LFO de la voz, de 0 a 3. Necesita Amp Mod.</td></tr></table></div>
+{hoja edit2}
+
+<section class="hoja">
+<h2 style="margin-top:0">Keyboard scaling</h2>
+<div class="par" style="grid-template-columns:70mm 1fr"><div>{foto edit-escala}</div><table>
+<tr><td><b>Break</b></td><td>La nota desde donde empieza a cambiar.</td></tr>
+<tr><td><b>Left · Right</b></td><td>Cuánto cambia Level a la izquierda y a la derecha de esa nota.</td></tr>
+<tr><td><b>Los dos botones</b></td><td>La curva de cada lado. Con <b>−</b> baja y con <b>+</b> sube; <b>Lin</b> es pareja y <b>Exp</b>, cada vez más.</td></tr>
+<tr><td><b>Rate Scale</b></td><td>Acorta la envolvente en las notas agudas, de 0 a 7.</td></tr></table></div>
+<p>Para que los agudos no lastimen: en un Modulator, dejá el botón derecho en <b>− Lin</b> y subí <b>Right</b>.</p>
+<h2>Algorithm</h2>
+<div class="par" style="grid-template-columns:62mm 1fr"><div>{foto edit-alg}</div><table>
+<tr><td><b>Flechas</b></td><td>Recorren los 32 algoritmos.</td></tr>
+<tr><td><b>Dibujo</b></td><td>Los de color se oyen; los otros modulan al que tienen debajo. Un clic elige ese operador.</td></tr>
+<tr><td><b>Feedback</b></td><td>El operador con la línea que vuelve se modula a sí mismo, de 0 a 7. Más alto, más áspero.</td></tr>
+<tr><td><b>Sync</b></td><td>Cada nota arranca en el mismo punto de la onda: el ataque sale siempre igual.</td></tr></table></div>
+<h2>Pitch envelope</h2>
+<div class="par" style="grid-template-columns:78mm 1fr"><div>{foto edit-tono}</div><div><p>Mueve la afinación de toda la voz. Funciona como la de los operadores: cuatro velocidades y cuatro niveles.</p><p><b>50</b> es la nota normal; más alto sube y más bajo baja. Con los cuatro niveles en 50 no hace nada. Para un golpe al empezar, subí <b>L4</b> y dejá <b>R1</b> alta.</p></div></div>
+<h2>LFO and transpose</h2>
+<div class="par" style="grid-template-columns:78mm 1fr"><div>{foto edit-lfo}</div><table>
+<tr><td><b>Onda</b></td><td>Cada clic pasa a la siguiente: Triangle, Saw down, Saw up, Square, Sine y S &amp; hold, que es al azar.</td></tr>
+<tr><td><b>Key sync</b></td><td>El LFO vuelve a empezar con cada nota.</td></tr>
+<tr><td><b>Speed · Delay</b></td><td>La velocidad, y cuánto tarda en aparecer.</td></tr>
+<tr><td><b>Pitch Mod</b></td><td>Cuánto mueve la afinación. Para el vibrato hace falta subir también <b>Pitch Sens</b>.</td></tr>
+<tr><td><b>Amp Mod</b></td><td>Cuánto mueve el nivel, en los operadores que tengan <b>LFO Amp</b>.</td></tr>
+<tr><td><b>Transpose</b></td><td>Semitonos, 24 para cada lado. Se guarda con la voz.</td></tr></table></div>
+<div class="dato"><p><b>Dos LFO distintos.</b> El de Edit es parte de la voz y viaja en el cartucho. Los de la placa de abajo son de GB-1: mueven cualquier perilla y se guardan en la performance.</p></div>
+{hoja edit3}
+
+<section class="hoja">
+<h1><i>8</i>Problemas comunes</h1>
+<table class="ancha"><tr><th style="width:52mm">Qué pasa</th><th>Qué hacer</th></tr>
+<tr><td>El DAW no encuentra GB-1</td><td>Revisá que la carpeta <b>GB-1.vst3</b> esté entera en <code>C:\Program Files\Common Files\VST3</code> y volvé a buscar plugins. Hace falta Windows y un DAW de 64 bits.</td></tr>
+<tr><td>Windows no deja abrir GB-1.exe</td><td><b>Más información</b> y después <b>Ejecutar de todas formas</b>.</td></tr>
+<tr><td>GB-1.exe no suena</td><td>En <b>Options &gt; Audio/MIDI Settings</b>, elegí tu placa de sonido y marcá tu teclado MIDI.</td></tr>
+<tr><td>No suena un lado</td><td>Mirá que la letra A o B esté prendida y que Volume no esté en 0. En Split, cada lado suena sólo en su parte del teclado.</td></tr>
+<tr><td>Está muy fuerte o distorsiona</td><td>Bajá <b>Out</b>. Si sigue, bajá el Volume de A y B. Los sonidos con Drive y mucho Feedback son los que más suben.</td></tr>
+<tr><td>Muevo la rueda y no pasa nada</td><td>Depende del sonido. En Matrix, elegí <b>Mod wheel</b> como fuente y un destino.</td></tr>
+<tr><td>En Mono, un acorde queda en otra nota</td><td>Manda la última nota que llega. Escribí la que quieras oír un poco después de las otras.</td></tr>
+<tr><td>Guardé un cartucho y quiero el de antes</td><td>Al lado está la copia. Sacale el final <code>.original</code> o <code>.bak</code> al nombre, después de mover el archivo nuevo a otra carpeta.</td></tr></table>
+<h2>Qué está probado</h2>
+<p>GB-1 0.9.0 se probó en Windows 11 con FL Studio 20 y REAPER 7. Puede andar en otros DAW. Todavía falta probar el aftertouch, y el programa independiente con un teclado MIDI de verdad. Los proyectos que guardes con esta versión van a abrir en las próximas.</p>
+<h2>¿Encontraste una falla?</h2>
+<p>Contala en <b>github.com/MrDorianG/gb-1/issues</b>, con tu DAW, tu versión de Windows y los pasos para repetirla.</p>
+<h2>Licencia y créditos</h2>
+<p>Idea, dirección del diseño y pruebas de Gary. Sonidos de Garyware. GB-1 es software libre, bajo la licencia GNU GPL v3, sin ninguna garantía. La música que hagas con GB-1 es tuya.</p>
+<p>El motor FM parte de Dexed y de music-synthesizer-for-Android. Hay partes adaptadas de Surge XT, Vital y Mutable Instruments, y la ventana usa JUCE. Los autores y las licencias están en <b>NOTICES.txt</b>.</p>
+<p>GB-1 es un proyecto independiente, sin relación con Yamaha Corporation y sin su respaldo. DX7 se nombra sólo para describir el formato de los cartuchos y el tipo de síntesis.</p>
+{hoja problemas}
+</body></html>

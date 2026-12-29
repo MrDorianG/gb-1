@@ -50,6 +50,8 @@ GB-1 is not code-signed, so Windows may show a warning the first time you open i
 | LFO shapes | `%APPDATA%\Garyware\GB-1 Shapes` |
 | New cartridges | The folder of the last cartridge you opened, or `Documents\GB-1 Cartridges` |
 
+**Manual (PDF, 23 pages):** [English](https://github.com/MrDorianG/gb-1/releases/download/v0.9.0/GB-1-Manual-EN.pdf) · [Spanish](https://github.com/MrDorianG/gb-1/releases/download/v0.9.0/GB-1-Manual-ES.pdf). Every screen, every effect and every knob, with pictures.
+
 ## Good to know
 
 - Tested on Windows 11 with FL Studio 20 and REAPER 7. Other DAWs may work but are untested. There is no macOS or Linux version.
